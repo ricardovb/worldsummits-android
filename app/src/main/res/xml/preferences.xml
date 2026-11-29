@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory
+        android:title="@string/SettingsActivity_general_category"
+        android:key="general_category">
+        
+        <ListPreference
+            android:key="timeout"
+            android:title="@string/SettingsActivity_timeout_Title"
+            android:summary="@string/SettingsActivity_timeout_Desc"
+            android:defaultValue="60000"
+            android:entries="@array/timeout"
+            android:entryValues="@array/timeoutValues" />
+
+        <CheckBoxPreference
+            android:key="showCompass"
+            android:title="@string/SettingsActivity_showCompass_Title"
+            android:summary="@string/SettingsActivity_showCompass_Desc"
+            android:defaultValue="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/SettingsActivity_coordinateType_category">
+        <CheckBoxPreference
+            android:title="@string/SettingsActivity_coordinateType_Title"
+            android:defaultValue="true"
+            android:key="checkboxCoordinateType"
+            android:summaryOn="@string/SettingsActivity_coordinateType_summaryOn"
+            android:summaryOff="@string/SettingsActivity_coordinateType_summaryOff" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

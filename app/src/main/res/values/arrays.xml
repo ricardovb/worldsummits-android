@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources tools:ignore="MissingTranslation" xmlns:tools="http://schemas.android.com/tools">
+    
+    <string-array name="timeout">
+        <item name="30">30 Seconds</item>
+        <item name="45">45 Seconds</item>
+        <item name="60">1 Minute</item>
+        <item name="90">90 Seconds</item>
+        <item name="120">2 Minutes</item>
+        <item name="180">3 Minutes</item>
+    </string-array>
+    
+    <string-array name="timeoutValues">
+        <item name="30">30000</item>
+        <item name="45">45000</item>
+        <item name="60">60000</item>
+        <item name="90">90000</item>
+        <item name="120">120000</item>
+        <item name="180">180000</item>
+    </string-array>
+
+    <string-array name="point_type_arrays">
+        <item>Peak</item>
+        <item>Attended Refuge</item>
+        <item>Refuge</item>
+        <item>Covered Vivac</item>
+        <item>Vivac</item>
+        <item>Water source</item>
+        <item>Parking</item>
+        <item>Camping area</item>
+        <item>Risk Area</item>
+        <item>Mountain pass</item>
+        <item>Lookout Area</item>
+        <item>Bridge</item>
+        <item>Crossroad</item>
+        <item>Information</item>
+    </string-array>
+    
+   <string-array name="route_dificulties_arrays">
+        <item>(1A) Easy</item>
+        <item>(1B) Easy +</item>
+        <item>(2A) Bit hard</item>
+        <item>(2B) Bit hard +</item>
+        <item>(3A) Some hard</item>
+        <item>(3B) Some hard +</item>
+        <item>(4A) Hard</item>
+        <item>(4B) Hard +</item>
+        <item>(5A) Very Hard</item>
+        <item>(5B) Very Hard +</item>
+        <item>(6A) Extremely hard</item>
+        <item>(6B) Extremely hard +</item>
+        <item>(7A) Abominable</item>
+        <item>(7B) Abominable +</item>
+    </string-array>
+    
+       <string-array name="route_dificulties_arrays_desc">
+        <item>Earrings (rock, snow and / or ice) with moderate slopes, always below 45%, which amounted to progress (in snow sometimes with ax). Easy climbs up to grade II. Some sections in crevassed glacier. Experienced mountaineers can climb without rope.</item>
+        <item>Earrings (rock, snow and / or ice) with moderate slopes, always below 45%, which amounted to progress (in snow sometimes with ax). Easy climbs up to grade II. Some sections in crevassed glacier. Experienced mountaineers can climb without rope.</item>
+        <item>Earrings (rock, snow and / or ice) with strong gradients always superior to 45%, although up walking. Edges and narrow ridges and air. Some difficult climbs up to grade III. Glaciers cracked. The use of the rope may be necessary in more than one occasion.</item>
+        <item>Earrings (rock, snow and / or ice) with strong gradients always superior to 45%, although up walking. Edges and narrow ridges and air. Some difficult climbs up to grade III. Glaciers cracked. The use of the rope may be necessary in more than one occasion.</item>
+        <item>Long slopes (rock, snow and / or ice) with strong gradients always higher than 50%, although they can walk up. Edges and narrow ridges and air. Climbing even moderately difficult vertical terrain, grades III ° and IV °. Glaciers badly cracked and complicated. Mandatory use of rope. Only for experienced mountaineers.</item>
+        <item>Long slopes (rock, snow and / or ice) with strong gradients always higher than 50%, although they can walk up. Edges and narrow ridges and air. Climbing even moderately difficult vertical terrain, grades III ° and IV °. Glaciers badly cracked and complicated. Mandatory use of rope. Only for experienced mountaineers.</item>
+        <item>Climbing maintained, both in rock (frequently IV°), ice or snow.</item>
+        <item>Climbing maintained, both in rock (frequently IV° or IV+°), ice or snow.</item>
+        <item>Ascents and complicated technical climbs in any terrain, being able to reach up to V classic climbing grade. Considerable length. Graduation Earrings limit. Very high exposure. Required a lot of technique. In remote locations.</item>
+        <item>Ascents and complicated technical climbs in any terrain, being able to reach up to V classic climbing grade. Considerable length. Graduation Earrings limit. Very high exposure. Required a lot of technique. In remote locations.</item>
+        <item>Extreme difficulty with tremendous exposure, long-term, in remote locations.</item>
+        <item>Extreme difficulty with tremendous exposure, long-term, in remote locations.</item>
+        <item>Extremely difficult and dangerous.</item>
+        <item>Extremely difficult and dangerous.</item>        
+    </string-array>
+    
+    <string-array name="route_dificulties_arrays_images">
+        <item>fs</item>
+        <item>fps</item>
+        <item>pds</item>
+        <item>pdps</item>
+        <item>ads</item>
+        <item>adps</item>
+        <item>ds</item>
+        <item>dps</item>
+        <item>mds</item>
+        <item>mdps</item>
+        <item>eds</item>
+        <item>edps</item>
+        <item>abos</item>
+        <item>abops</item>
+    </string-array>
+    
+    <string-array name="locationAccuracy">
+        <item name="1">Very accurate, high battery consumption</item>
+        <item name="2">Normal accuracy, normal consumption of battery</item>
+        <item name="3">Low accuracy, low battery consumption</item>
+    </string-array>
+    
+    <string-array name="locationAccuracyValues">
+        <item name="1">1</item>
+        <item name="2">2</item>
+        <item name="3">3</item>
+    </string-array>
+
+    <string-array name="offlineMapsQuality">
+        <item name="LOW">Low quality</item>
+        <item name="MEDIUM">Medium quality</item>
+        <item name="HIGH">High quality</item>
+    </string-array>
+
+    <string-array name="offlineMapsQualityValues">
+        <item name="LOW">LOW</item>
+        <item name="MEDIUM">MEDIUM</item>
+        <item name="HIGH">HIGH</item>
+    </string-array>
+
+</resources>

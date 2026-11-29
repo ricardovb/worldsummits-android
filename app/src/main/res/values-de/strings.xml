@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources tools:ignore="MissingTranslation" xmlns:tools="http://schemas.android.com/tools">
+
+    <string name="app_name">WorldSummits</string>
+    <string name="lang_code">de-GE</string>
+
+    <!--     <string name="title_activity_main">"WorldSummits - Menü"</string> -->
+<!--     <string name="activity_play">Viewer-Gipfel</string> -->
+<!--     <string name="activity_track">Route starten</string> -->
+<!--     <string name="activity_track_recording">Route Preis</string> -->
+<!--     <string name="activity_contact">Kontakt</string> -->
+    
+<!--     <string name="setlocation_activity_title">WorldSummits - Legen Sie Ihre Position</string> -->
+<!--     <string name="setlocation_activity_desc">Erstens, gründen Sie Ihre Position:</string> -->
+<!--     <string name="mylocation_activity_title">WorldSummits - Meine Position</string> -->
+    
+<!--     <string name="app_cust_panel_view_altitudetxt">Höhe : %1$s m, Genauigkeit : %2$s m</string> -->
+<!--     <string name="app_cust_panel_view_calibratingtxt">Kalibrieren: </string> -->
+<!--     <string name="app_cust_panel_view_calibratehelptxt">"Schalten Sie das Telefon auf seinem 3-Achsen ..."</string> -->
+<!--     <string name="app_cust_panel_view_versiontxt">Version %1$s</string> -->
+<!--     <string name="app_customview_distancetxt">Entfernung: %1$s km</string> -->
+<!--     <string name="app_main_msg_starting">Ausgehend Anwendung</string> -->
+<!--     <string name="app_main_msg_preparing_view">Vorbereiten Ansicht</string> -->
+<!--     <string name="app_main_msg_sensor_error">Fehler: Kann nicht mit Orientierungssensoren anschließen.</string> -->
+<!--     <string name="app_main_msg_cancelling">Abbrechen</string> -->
+<!--     <string name="app_main_msg_gettingaltitude">Beratung Höhe</string> -->
+<!--     <string name="app_main_photo_title">WorldSummits: Foto anzeigen</string> -->
+<!--     <string name="app_main_photo_desc">Fotografie getan hat und ist von der Galerie zugänglich. Möchten Sie das Bild jetzt getroffen sehen?</string> -->
+<!--     <string name="app_main_location_error">"Nicht in der Lage, die Position, nicht genug Signal zu bekommen. Klicken Sie auf "Wiederholen", um es erneut zu versuchen."</string> -->
+<!--     <string name="app_main_location_notavaliable">Nicht verfügbar</string> -->
+<!--     <string name="app_main_location_seterror_title">Fehlgeschlagen, um Ihre Position anzuzeigen.</string> -->
+<!--     <string name="app_main_location_seterror_lat">Nicht in der Lage, um die Breite zu etablieren. Überprüfen Sie den Wert, den Sie festlegen.</string> -->
+<!--     <string name="app_main_location_seterror_long">Nicht in der Lage, um die Länge zu schaffen. Überprüfen Sie den Wert, den Sie festlegen.</string> -->
+<!--     <string name="app_main_location_seterror_alt">Nicht in der Lage, um die Höhe zu schaffen. Überprüfen Sie den Wert, den Sie festlegen.</string> -->
+<!--     <string name="app_main_location_seterror">Nicht in der Lage, um die Position zu etablieren.</string> -->
+<!--     <string name="app_main_location_set">Gründung Position</string> -->
+<!--     <string name="app_main_location_get">Wie Sie Ihre Position</string> -->
+<!--     <string name="app_main_location_distances">Berechnen von Abständen</string> -->
+<!--     <string name="app_main_nosummits">Keine Spitzen, um den gewählten Betrachtungsabstand angezeigt werden, geben Sie bitte eine größere Distanz Vision Einstellungen.</string> -->
+<!--     <string name="app_main_location_summdistances">Berechnet: %1$s Gipfel.</string> -->
+<!--     <string name="app_main_location_btntryget">Wiederholen</string> -->
+<!--     <string name="app_main_location_btnsettings">"Öffnen Sie Einstellungen"</string> -->
+<!--     <string name="app_main_close_title">WorldSummits: Schließen</string> -->
+<!--     <string name="app_main_close_desc">Wollen Sie wirklich schließen?</string> -->
+<!--     <string name="app_main_location_disabled">"Nicht in der Lage, um die Position zu bekommen, Anbietern von Standorten sind deaktiviert. Klicken Sie auf 'Open-Einstellungen ", um sie zu aktivieren, und versuchen Sie es erneut."</string> -->
+<!--     <string name="app_main_gps_disabled">"Das GPS ist deaktiviert. Klicken Sie auf 'Open-Einstellungen ", um es zu aktivieren, und versuchen Sie es erneut, aber klicken Sie auf" Weiter ", um zu versuchen, um die Netzwerke für Ihre Position zu verwenden."</string> -->
+<!--     <string name="app_main_check_expansions">Überprüfen aktiven Erweiterungen</string> -->
+<!--     <string name="main_activity_btnselect">"Wählen"</string> -->
+<!--     <string name="main_activity_location_title">Das ist Ihre Position:</string> -->
+<!--     <string name="main_activity_location_lat">Breite:</string> -->
+<!--     <string name="main_activity_location_lon">"Länge:"</string> -->
+<!--     <string name="main_activity_location_alt">"Höhe:"</string> -->
+<!--     <string name="main_activity_get_gps_location">Holen Position mit GPS</string> -->
+<!--     <string name="main_activity_set_manual_location">Hand vorgegebene Position</string> -->
+<!--     <string name="main_activity_set_google">Geben Position mit Google Maps</string> -->
+<!--     <string name="main_activity_set_location_desc">"Es gibt Ihre Position (default Mount Everest):"</string> -->
+<!--     <string name="main_activity_set_location">Set Position</string> -->
+<!--     <string name="app_main_msg_click_on_poi_to_show">"Klicken Sie auf das POI Sie sehen möchten."</string> -->
+<!--     <string name="app_main_msg_showing_poi_info">Bitte warten Punktinformationen.</string> -->
+<!--     <string name="main_activity_adjuststart">"Verwenden Sie die Pfeile, um die Ausrichtung zu korrigieren"</string> -->
+<!--     <string name="main_activity_adjustsaved">"Korrigiert Orientierung"</string> -->
+<!--     <string name="main_activity_adjustreset">"Orientierung wiederhergestellt"</string> -->
+<!--     <string name="app_main_betterlocationrecived">"Erhalten genauere Lage. Neuberechnung Tops ..."</string> -->
+    
+<!-- 	<string name="menu_search">"Suche nach Top-"</string> -->
+<!-- 	<string name="menu_suggest_summit">"Schlagen Sie Punkt von Interesse"</string> -->
+<!-- 	<string name="menu_location">Meine Position</string> -->
+<!-- 	<string name="menu_profile">Mein Profil</string> -->
+<!-- 	<string name="menu_routes">Routes</string> -->
+<!-- 	<string name="menu_expansions">Erweiterungen</string> -->
+<!-- 	<string name="menu_settings">Einstellungen</string> -->
+<!-- 	<string name="menu_adjust">Passen Orientierung</string> -->
+<!-- 	<string name="menu_contact_req">"Kontakt und Vorschläge"</string> -->
+<!-- 	<string name="menu_more">Mehr</string> -->
+<!-- 	<string name="menu_ascents">Summits unregistrierten</string> -->
+<!-- 	<string name="menu_fmmservices">Servicios FMM</string> -->
+		
+<!--     <string name="app_settings">WorldSummits - Einstellungen</string> -->
+<!--     <string name="settings_activity_btnsave">"Änderungen Speichern"</string> -->
+    
+<!--     <string name="disclaimer_activity_title">Anwendungsempfehlungen</string> -->
+<!--     <string name="disclaimer_activity_desc">"Um die sich bei der Anwendung zu verbessern, ist es ratsam, zu prüfen und, falls erforderlich, die von der GPS (Höhe und Position) gesammelten Werte zu korrigieren. Damit sind auch die von den Sensoren erfassten Ausrichtung manuell einzustellen. Diese Korrekturen und stellen Sie den Betrachtungsabstand sind besonders nützlich, wenn Sie sich in den Bergen und nicht weit von den Gipfeln die Sie überprüfen möchten. Um diese Korrekturen benutzen Sie die im Menü verfügbaren Optionen."</string> -->
+<!--     <string name="disclaimer_activity_cover">"Achten Sie darauf, die Abdeckung nicht mobilen magnetischen Komponenten, wenn dies der Fall zurücktreten sollte."</string> -->
+<!--     <string name="disclaimer_activity_checkbox">Zeigen diese Empfehlung zu starten</string> -->
+<!--     <string name="disclaimer_activity_btncontinue">Fortsetzen</string> -->
+    
+<!--     <string name="app_expansions">WorldSummits - Erweiterungen</string> -->
+<!--     <string name="expansions_activity_connection_error">"Keine Verbindung zum Google Market zu verbinden."</string> -->
+<!--     <string name="expansions_activity_pleasewait">"Warten Sie mal ..."</string> -->
+<!--     <string name="expansions_activity_gettinginfo">"Daten werden geladen ..."</string> -->
+<!--     <string name="expansions_activity_confirmbuy_title">WorldSummits: Aktivieren Expansion</string> -->
+<!--     <string name="expansions_activity_confirmbuy_msg">"Aktivieren Expansion: '%1$s'?"</string> -->
+<!--     <string name="expansions_activity_cantbuymsg">Fehler beim Ausbau zu ermöglichen. Versuchen Sie es später noch einmal.</string> -->
+<!--     <string name="expansions_activity_errortitle">WorldSummits: Fehler</string> -->
+<!--     <string name="expansions_activity_activatecode_title">WorldSummits: Aktivieren Expansion</string> -->
+<!--     <string name="expansions_activity_activatecode_desc">"Geben Sie Ihren Aktivierungscode ein und klicken Sie auf "OK"."</string> -->
+<!--     <string name="expansions_activity_refuges_name">Berghütten, Biwaks und mehr</string> -->
+<!--     <string name="expansions_activity_refuges_desc">"Alle befinden sich in der Datenbank des WorldSummits.Net. Berghütten, Biwaks, Springbrunnen, Parkplätze, Campingplätze und gefährlichen Orten weltweit. Die Datenbank der Sehenswürdigkeiten ist mit jeder Version der Anwendung aktualisiert. Aktivierung fortsetzen, auch wenn Sie die Anwendung neu zu installieren."</string> -->
+<!--     <string name="expansions_activity_noads_name">"Wünscht keine Werbung"</string> -->
+<!--     <string name="expansions_activity_noads_desc">"Ausblenden WorldSummits Werbung. Aktivierung fortsetzen, auch wenn Sie die Anwendung neu zu installieren."</string> -->
+<!--     <string name="expansions_activity_main_no_items">"Keine Erweiterungen, die zu zeigen."</string> -->
+<!--     <string name="expansions_activity_menu_activatecode">"Aktivieren Expansion mit einem Code"</string> -->
+<!-- 	<string name="update_expansions">"sensorValuesChanged Erweiterungen"</string> -->
+<!-- 	<string name="waitforexpansion">"Die Erweiterung kann einige Zeit dauern, um zu aktivieren. Aktualisiert die letzte Erweiterung für eine Weile, wenn nicht automatisch aktiviert."</string> -->
+<!-- 	<string name="expansions_activity_expires">Gültigkeitsdatum: %1$s</string> -->
+<!-- 	<string name="expansions_activity_wspro_name">WorldSummits PRO</string> -->
+<!--     <string name="expansions_activity_wspro_desc">"Aktive alle Erweiterungen WorldSummits mit einem einzigen Mausklick."</string> -->
+    
+<!--     <string name="app_suggestsummit">"Sehenswürdigkeit hinzufügen"</string> -->
+<!--     <string name="suggest_activity_extrasubject">WorldSummits - Vorgeschlagene neue Gipfel</string> -->
+<!-- 	<string name="suggest_activity_extrabody">Name: %1$s\nType: %2$s\POI Name: %3$s\nLatitude: %4$s\nLongitude:  %5$s\nAltitude: %6$s</string> -->
+<!-- 	<string name="suggest_activity_intentname">"Senden Sie Vorschläge:"</string> -->
+<!-- 	<string name="suggest_activity_title">Schlagen Sie Punkt von Interesse</string> -->
+<!-- 	<string name="suggest_activity_desc">"Wenn Sie ein Wahrzeichen vorschlagen wollen nur Ihre numbre, Punkttyp, Punktname, Position und Höhe zu füllen. Sie können Ihre aktuelle Position verwenden, wie standardmäßig, wenn Sie sich auf den Punkt in Frage. Danke für Ihren Beitrag."</string> -->
+<!-- 	<string name="suggest_activity_lblname">Gib deinen Namen ein:</string> -->
+<!-- 	<string name="suggest_activity_lbltype">POI-Typ:</string> -->
+<!-- 	<string name="suggest_activity_lblsummname">Point Name.</string> -->
+<!-- 	<string name="suggest_activity_lbllat">latitude des POI:</string> -->
+<!-- 	<string name="suggest_activity_lbllong">"Länge des POI:"</string> -->
+<!-- 	<string name="suggest_activity_lblalt">Altitude POI:</string> -->
+<!-- 	<string name="suggest_activity_btnadd">"Hinzufügen"</string> -->
+<!-- 	<string name="suggest_activity_fillall">"Der Punkt wurde zugegeben. Sie müssen alle Felder ausfüllen."</string> -->
+<!-- 	<string name="suggest_activity_lblvisibility">Sichtbarkeit:</string> -->
+<!-- 	<string name="suggest_activity_lblvisibilityPriv">"Private (Lokal)"</string> -->
+<!-- 	<string name="suggest_activity_lblvisibilityPublic">"Öffentlichkeit"</string> -->
+<!-- 	<string name="publishrouteactivity_rute_info">"Route Informationen:"</string> -->
+<!-- 	<string name="suggest_activity_select_if_available">"Ist einer dieser Punkte?"</string> -->
+<!-- 	<string name="suggest_activity_is_other">"Nein, es ist eine andere"</string> -->
+	
+<!--     <string name="app_map">WorldSummits - Karte</string> -->
+<!-- 	<string name="app_map_connectionerror">"Nicht in der Lage, um Google Maps zu verbinden."</string> -->
+<!-- 	<string name="app_map_buttonSaveLocatonExit">Set Position</string> -->
+<!-- 	<string name="app_map_setAltitude">"Bitte geben Sie Ihre Körpergröße:"</string> -->
+<!-- 	<string name="app_map_buttonMapExit">"Rückkehr"</string> -->
+<!-- 	<string name="app_map_clickfordetails">"Mehr Informationen"</string> -->
+	
+<!-- 	<string name="app_contact">WorldSummits - Kontakt</string> -->
+<!-- 	<string name="contact_activity_extrasubject">"WorldSummits - Kontakt und Vorschläge"</string> -->
+<!-- 	<string name="contact_activity_extrabody">Name: %1$s\nNachricht: %2$s</string> -->
+<!-- 	<string name="contact_activity_intentname">"Anfrage senden oder einen Vorschlag:"</string> -->
+<!-- 	<string name="contact_activity_title">"Kontakt und Vorschläge"</string> -->
+<!-- 	<string name="contact_activity_desc">"Wenn Sie die Entwickler zu kontaktieren oder einen Vorschlag wünschen, können Sie füllen Sie einfach dieses Formular aus und drücken Sie auf "Senden". Sie können auch www.facebook.com/WorldSummits und hinterlassen Sie eine Nachricht, ein Kommentar und ich werde so schnell wie möglich zu beantworten."</string> -->
+<!-- 	<string name="contact_activity_lblname">"Gib deinen Namen ein:"</string> -->
+<!-- 	<string name="contact_activity_lblsuggestion">"Geben Sie Ihre Anfrage oder Anregung:"</string> -->
+<!-- 	<string name="contact_activity_btnsend">Senden</string> -->
+	
+<!-- 	<string name="SettingsActivity_general_category">"Allgemeine Einstellung"</string> -->
+<!-- 	<string name="SettingsActivity_distanceOfView_Title">"Betrachtungsabstand"</string> -->
+<!-- 	<string name="SettingsActivity_distanceOfView_Desc">"Gibt die maximale Entfernung, die ein Gipfeltreffen sein wird."</string> -->
+<!-- 	<string name="SettingsActivity_maxSummits_Title">"Anzahl der Peaks"</string> -->
+<!-- 	<string name="SettingsActivity_maxSummits_Desc">"Zeigt die maximale Anzahl von Spitzen angezeigt."</string> -->
+<!-- 	<string name="SettingsActivity_summitDensity_Title">Dichtespitzen</string> -->
+<!-- 	<string name="SettingsActivity_summitDensity_Desc">"Zeigt an, wie sie gruppiert Spitzen sein."</string> -->
+<!-- 	<string name="SettingsActivity_timeout_Title">Wartezeit Positions</string> -->
+<!-- 	<string name="SettingsActivity_timeout_Desc">"Position Wartezeit vor der Meldung unzureichend GPS-Signal."</string> -->
+<!-- 	<string name="SettingsActivity_showCompass_Title">Show Kompass</string> -->
+<!-- 	<string name="SettingsActivity_showCompass_Desc">"Ein- oder Ausblenden der Kompass."</string> -->
+<!-- 	<string name="SettingsActivity_textSize_Title">"Textgröße"</string> -->
+<!-- 	<string name="SettingsActivity_textSize_Desc">"Gibt die Größe des Textes angezeigt werden"</string> -->
+<!-- 	<string name="SettingsActivity_coordinateType_category">"GPS-Koordinaten-Format"</string> -->
+<!-- 	<string name="SettingsActivity_coordinateType_Title">Tragen:</string> -->
+<!-- 	<string name="SettingsActivity_coordinateType_summaryOn">"Grad, Minuten, Sekunden"</string> -->
+<!-- 	<string name="SettingsActivity_coordinateType_summaryOff">"Dezimalwerte"</string> -->
+
+<!-- 	<string name="app_searchsummit">Suche nach Top:</string> -->
+<!--     <string name="searchpoiactivity_searchsummitdesc">"Gibt den Namen des Spitzen. Wenn die Spitze ist in Ansicht wird als Vorschlag angezeigt. Wählen Sie die Spitze Empfohlene. Presse "Fertig" und drücken Sie dann "Select", um zu sehen, wo diese Spitze."</string> -->
+<!--     <string name="searchpoiactivity_searchsummitname">Spitze: </string> -->
+    
+<!-- 	<string name="back">"Zurück"</string> -->
+	
+<!-- 	<string name="app_downloaded_routes">"Klicken Sie auf die Route, die Sie konsultieren möchten"</string> -->
+<!-- 	<string name="app_no_routes">"Keine routen."</string> -->
+<!-- 	<string name="app_route_downloaded">"Die Route korrekt heruntergeladen"</string> -->
+<!-- 	<string name="app_route_download_error">"Die Route konnte nicht heruntergeladen werden. Bitte versuchen Sie es später noch einmal."</string> -->
+<!-- 	<string name="app_download_routes">"Suchen und Herunterladen von Routen"</string> -->
+<!-- 	<string name="app_import_routes">Import</string> -->
+<!-- 	<string name="app_route_will_be_showed">Die Route wird im Sucher angezeigt.</string> -->
+	
+<!--     <string name="routes_activity_confirmdelete_title">"WorldSummits: Route zu löschen"</string> -->
+<!--     <string name="routes_activity_confirmdelete_msg">"Klicken Sie "Ja", um den Pfad und alle Ihre Fotos zu löschen. Route zu löschen: '%1$s'"</string> -->
+    
+<!--     <string name="routes_images_activity_confirmdelete_title">"WorldSummits: Foto löschen"</string> -->
+<!--     <string name="routes_images_activity_confirmdelete_msg">"Klicken Sie "Ja" um das Foto aus der Route löschen."</string> -->
+    
+<!--     <string name="confirm_ascent_title">"Herzlichen Glückwunsch!"</string> -->
+<!--     <string name="confirm_ascent_msg">"Diese Gipfel: %1$s, Haben Sie vor, geben Aktion hinzufügen zu Ihrem Profil?"</string> -->
+
+<!--     <string name="ascents_title">"Gipfel noch nicht registriert Ihr Profil, klicken Sie auf den Gipfel den registrieren."</string> -->
+<!--     <string name="ascents_no_ascents">Keine Gipfel, um zu registrieren.</string> -->
+<!--     <string name="ascents_ascent_date">"Datum: %1$s"</string> -->
+    
+<!--     <string name="register_ascensts_title">"Gipfel Registrier"</string> -->
+<!--     <string name="register_ascensts_connectionerror">"Es gibt keinen Internet-Anschluss. Der Gipfel ist in der Liste der Gipfel abgemeldet gespeichert."</string> -->
+    
+<!--     <string name="internet_connectionerror">"Sie müssen über einen Internetzugang, um diesen Vorgang auszuführen."</string> -->
+    
+<!--     <string name="app_main_msg_showing_registerascent">"Bitte warten Sie, während die Route der Gipfel geladen werden."</string> -->
+    
+<!--     <string name="gmaps_types">Kartentyp</string> -->
+<!--     <string name="gmaps_select_types">"Wählen Sie den Typ der Karte:"</string> -->
+<!--     <string name="gmaps_types_satellite">Satellit</string> -->
+<!--     <string name="gmaps_types_normal">Normal</string> -->
+<!--     <string name="gmaps_types_terrain">Contours</string> -->
+    
+<!--     <string name="tracker_distance">Entfernung: %1$sKm</string> -->
+<!--     <string name="tracker_altitude">"Höhe: %1$sm"</string> -->
+<!--     <string name="tracker_velocity">"Geschwindigkeit: %1$skm/h"</string> -->
+<!--     <string name="tracker_desnivel_pos">"Pos. Steigung: %1$sm"</string> -->
+<!--     <string name="tracker_avgvelocity">"Durchschnittsgeschwindigkeit: %1$skm/h"</string> -->
+<!--     <string name="tracker_desnivel_neg">"Neg. Steigung: %1$sm"</string> -->
+<!--     <string name="tracker_maxvelocity">"Höchstgeschwindigkeit: %1$skm/h"</string> -->
+<!--     <string name="tracker_minaltitude">"Mindesthöhe: %1$sm"</string> -->
+<!--     <string name="tracker_maxaltitude">"Max. Höhe: %1$sm"</string> -->
+<!--     <string name="tracker_altitudegain">"Gain Höhe: %1$sm/h"</string> -->
+<!--     <string name="tracker_altitudegainavg">"Gain. avg: %1$sm/h"</string> -->
+<!--     <string name="tracker_altitudegainmax">"Gain. max: %1$sm/h"</string> -->
+<!--     <string name="tracker_accuracy">"Genauigkeit Gps: %1$sm"</string> -->
+<!--     <string name="tracker_latitude">"Lat: %1$s"</string> -->
+<!--     <string name="tracker_longitude">"Lon: %1$s"</string> -->
+<!--     <string name="tracker_altimetry">"Höhenmessung:"</string> -->
+<!--     <string name="tracker_map">"Karte:"</string> -->
+<!--     <string name="tracker_help">"Klicken Sie auf das rote Taste Aufzeichnung der Reiseroute"</string> -->
+<!--     <string name="tracker_startrecording">"Aufnahme starten"</string> -->
+<!--     <string name="tracker_recording">"Aufnahme Route. Beginnt zu laufen."</string> -->
+<!--     <string name="tracker_stopped">Sparroute</string> -->
+<!--     <string name="tracker_impaccuracy">"Die Verbesserung der GPS-Genauigkeit, Strom: %1$sm"</string> -->
+<!--     <string name="tracker_startdate"> - Startseite Route.</string> -->
+<!--     <string name="tracker_enddate"> - Ende der Route.</string> -->
+<!--     <string name="tracker_justascended">Diese Gipfel: </string> -->
+<!--     <string name="tracker_justarrived">Du hast erreicht: </string> -->
+<!--     <string name="tracker_details">Details:</string> -->
+<!--     <string name="tracker_routenotsaved">"Die Route wurde nicht gespeichert. Mindestens 2 GPS-Positionen erforderlich sind."</string> -->
+<!--     <string name="tracker_cancelgetlocation">"Stornieren Sie erhalten Position"</string> -->
+<!--     <string name="tracker_phototaken">"Das Foto wurde erfolgreich gespeichert."</string> -->
+<!--     <string name="tracker_leyendcoverage">"Deckungsbereich"</string> -->
+<!--     <string name="tracker_continueroute">"Möchten Sie die Route weiter: %1$s ?"</string> -->
+<!--     <string name="tracker_rest">"Rest:"</string> -->
+<!--     <string name="tracker_editdescription">"Beschreibung bearbeiten"</string> -->
+    
+<!--     <string name="TrackerSettingsActivity_locationAccuracy_Title">"Genauigkeit Strecke"</string> -->
+<!--     <string name="TrackerSettingsActivity_locationAccuracy_Desc">"Bestimmt die Genauigkeit des route und der erforderlichen Batterieverbrauch."</string> -->
+<!--     <string name="TrackerSettingsActivity_checkCoverage_Title">"Deckungsprüfung"</string> -->
+<!--     <string name="TrackerSettingsActivity_checkCoverage_Desc">"Überprüfen Sie, ob Punkte auf der route Deckungsprüfung."</string> -->
+<!--     <string name="TrackerSettingsActivity_recomendedText_Title">Empfehlung:</string> -->
+<!--     <string name="TrackerSettingsActivity_recomendedText_Desc">"Um Batteriespar erhöhen, wenn Sie nicht Überprüfen Berichterstattung, empfehlen wir, dass während der route legte das Telefon in den Flugmodus."</string> -->
+    
+<!--     <string name="app_om_tackersettings">"Karten offline Einstellungen"</string> -->
+<!--     <string name="app_om_tackersettings_enabled">"Aktiviert Karten offline"</string> -->
+<!--     <string name="app_om_tackersettings_enabled_desc">"Legt fest, ob die Karten zu ziehen, erhöht den Batterieverbrauch."</string> -->
+<!--     <string name="app_om_tackersettings_source">"Kartentyp offline:"</string> -->
+<!--     <string name="app_om_tackersettings_source_desc">"Stellen Sie die Art oder Quelle der Karte."</string> -->
+<!--     <string name="app_om_tackersettings_onfly">"Offline-Karten im laufenden Betrieb"</string> -->
+<!--     <string name="app_om_tackersettings_onfly_desc">"Gibt an, ob die Offline-Karten automatisch während der route heruntergeladen werden. (Hohe Batterieverbrauch)"</string> -->
+<!--     <string name="app_om_title">Karten offline</string> -->
+<!--     <string name="app_om_download">"Laden Sie Offline-Karten"</string> -->
+<!--     <string name="app_om_dirsize">"Größe Karten Offline-Ordner-: %1$s MB"</string> -->
+<!--     <string name="app_om_clearfolder">"saubere Ordner"</string> -->
+    
+<!--     <string name="upload_route_msg">"Möchten Sie diesen route zu Ihrem Profil hinzufügen?"</string> -->
+<!--     <string name="app_main_msg_showing_upload_route">"Por favor, espere el siguiente formulario para enviar su ruta."</string> -->
+    
+<!--     <string name="upload_route_title">"Beitrag Route"</string> -->
+<!--     <string name="upload_route_connectionerror">"Es gibt keinen Internet-Anschluss. Die Route in der Routenliste gespeichert."</string> -->
+<!--     <string name="upload_route_later">"Die Route in der Routenliste gespeichert und können später veröffentlicht."</string> -->
+<!--     <string name="tracker_confirmstop">"Stoppen Sie diese Aufnahme und die Route zu speichern? Sie haben 5 Tage, um auch weiterhin die Aufzeichnung der Route von dieser Position, wenn Sie neue route nicht aufzeichnen."</string> -->
+<!--     <string name="tracker_pause">"Stoppen Aufnahme"</string> -->
+    
+<!--     <string name="search_routes_msg">"Finden Sie Routen nach Position oder nach Namen"</string> -->
+<!--     <string name="search_routes_usegps">"Finden Sie Routen in der Nähe meiner"</string> -->
+<!--     <string name="search_routes_searchname">"Suche nach Namen"</string> -->
+    
+<!--     <string name="send_route_by_email">"Route, die nicht per E-Mail erteilt werden können senden"</string> -->
+<!--     <string name="click_on_route_to_send">"Klicken Sie auf die Route, die Sie per E-Mail senden möchten."</string> -->
+<!--    	<string name="noemailclients">"Sie haben keine E-Mail-Clients installiert."</string> -->
+	
+<!-- 	<string name="routenavigatoractivity_title">"Notfall zurück"</string> -->
+<!-- 	<string name="routenavigatoractivity_selldesc">"Wenn Sie verloren gehen während der Aufnahme einer Route, Klicken Notfall Rückkehr und Weltgipfeln werden Sie zu Beginn der Routenführung. La activación continuará aunque reinstales la aplicación. Se requieren sensor magnetico y brújula."</string> -->
+<!-- 	<string name="routenavigatoractivity_desc">"Möchten Sie WorldSummits Sie zum Beginn der Route zu führen?"</string> -->
+<!-- 	<string name="routenavigatoractivity_end">"Herzlichen Glückwunsch! Sie haben den Anfang der Route erreicht."</string> -->
+<!-- 	<string name="routenavigatoractivity_distance">"Entfernung zum Beginn: %1$sKm"</string> -->
+<!-- 	<string name="routenavigatoractivity_continuewalking">Fahren Sie geradeaus</string> -->
+<!-- 	<string name="routenavigatoractivity_turnleft">Links abbiegen</string> -->
+<!-- 	<string name="routenavigatoractivity_turnright">Rechts abbiegen</string> -->
+<!-- 	<string name="routenavigatoractivity_routestart">"Beginn der Route: %1$s"</string> -->
+<!-- 	<string name="routenavigatoractivity_keeprecording">"Die Route führt weiter die Aufnahme, während Sie zurück an den Anfang zu gehen."</string> -->
+<!-- 	<string name="routenavigatoractivity_sharelocation">"Position senden"</string> -->
+	
+<!-- 	<string name="wsservice_publishing">Publizieren</string> -->
+<!-- 	<string name="wsservice_pending">Fortschritt</string> -->
+<!-- 	<string name="wsservice_routes">routen</string> -->
+<!-- 	<string name="wsservice_images">Bilder</string> -->
+<!-- 	<string name="wsservice_points">Punkte</string> -->
+<!-- 	<string name="wsservice_connectionerror">"Verbindungsverlust. Neuer Versuch in %1$s Sekunden."</string> -->
+<!-- 	<string name="wsservice_completed">"Veröffentlichen Sie fertig!"</string> -->
+<!-- 	<string name="publishrouteactivity_fillname">"Stellen Sie den Routennamen"</string> -->
+<!-- 	<string name="publishrouteactivity_title">"Veröffentlichen Sie Ihre Route:"</string> -->
+<!-- 	<string name="publishrouteactivity_photos">"Bilder anzeigen"</string> -->
+<!-- 	<string name="publishrouteactivity_restore">"Wiederherstellen Änderungen"</string> -->
+<!-- 	<string name="publishrouteactivity_routename">Routennamen:</string> -->
+<!-- 	<string name="publishrouteactivity_dificulty">Schwierigkeit:</string> -->
+<!-- 	<string name="publishrouteactivity_description">Beschreibung:</string> -->
+<!-- 	<string name="publishrouteactivity_publish">"Beitrag Route"</string> -->
+<!-- 	<string name="routes_activity_startpublish">"Es gibt keine veröffentlichten Routen. Möchten Sie zu veröffentlichen?"</string> -->
+<!-- 	<string name="routes_activity_stoppublish">"Zahlt sich aus Veröffentlichungen?"</string> -->
+<!-- 	<string name="routes_activity_share">"Teilen Route"</string> -->
+	
+<!-- 	<string name="new_version_found">"WorldSummits Ihre Version veraltet ist. Sie wollen jetzt aktualisieren?"</string> -->
+	
+<!-- 	<string name="rate_this_app_title">Beurteilen %1$s</string> -->
+<!-- 	<string name="rate_this_app_text">"Wenn Sie verwenden %1$s. Bitte nehmen Sie sich, es zu schätzen. Danke für ihre Hilfe."</string> -->
+<!-- 	<string name="rate_this_app_later">"Erinnere mich später"</string> -->
+<!-- 	<string name="rate_this_app_no">"Nein danke"</string> -->
+	
+<!--     <string name="app_main_sharephoto_title">WorldSummits: Foto teilen</string> -->
+<!--     <string name="app_main_sharephoto_desc">"Möchten Sie das Foto teilen?"</string> -->
+<!-- 	<string name="share">"Foto teilen"</string> -->
+	
+<!-- 	<string name="calibrate_title">"kalibrieren Sensoren"</string> -->
+<!-- 	<string name="calibrate_msg">"Um die Genauigkeit der Anzeige zu verbessern, ist es ratsam, um die Ausrichtung zu kalibrieren. Jetzt kalibrieren?"</string> -->
+	
+<!-- 	<string name="app_routes_to_import">"Klicken Sie auf die zu importierende Datei"</string> -->
+<!-- 	<string name="app_no_gpx_files">"Kein Ergebnis Gpx/Plt/KML/Trk in WorldSummits SD-Karte Ordner"</string> -->
+<!-- 	<string name="app_route_imported">"Die Route wurde erfolgreich importiert"</string> -->
+<!-- 	<string name="app_route_not_imported">"Fehlgeschlagen, um die Strecke zu importieren"</string> -->
+<!-- 	<string name="app_loadmilisdialog_title">"Import: %1$s"</string> -->
+<!-- 	<string name="app_loadmilisdialog_text">"Importieren Sie die Wegpunkte Zeitstempel? Dies ermöglicht Ihnen, den Pfad festgelegt und automatisch in Ihrem Profil einmal veröffentlicht. Andernfalls wird die Route ist nicht markiert als getan, aber können Punkte für die Zusammenarbeit nach der Veröffentlichung erhalten."</string> -->
+<!-- 	<string name="app_loadmilisdialog_milis">"Import-Zeitstempel"</string> -->
+<!-- 	<string name="app_loadmilisdialog_skip">"überspringen Sie Schritt"</string> -->
+	
+<!-- 	<string name="poilistactivity_title">"Orte von Interesse im Hinblick auf"</string> -->
+<!-- 	<string name="app_main_plane_mode">"Der Flugmodus aktiviert ist, deaktivieren Sie es bitte und versuchen es noch einmal."</string> -->
+<!-- 	<string name="notifications_pending">"Sie haben %1$d anstehenden Meldungen. Wollen Sie sie jetzt?"</string> -->
+	
+<!-- 	<string name="view_suggestion_msg">"Halten Sie das Telefon, als ob Sie ein Bild an der Spitze, die Sie sehen wollen, nehmen wollten."</string> -->
+	
+<!-- 	<string name="app_connectionerror">"Verbindungsverlust. Neuer Versuch ..."</string> -->
+	
+<!-- 	<string name="upload_content_dialog_message">"Auswählen:"</string> -->
+<!-- 	<string name="upload_content_dialog_camera">"Führen Sie Foto"</string> -->
+<!-- 	<string name="upload_content_dialog_gallery">"Von der Galerie"</string> -->
+	
+<!-- 	<string name="search_activity_title">Suche</string> -->
+<!-- 	<string name="app_reload">Nachladen</string> -->
+	
+<!-- 	<string name="sharelocation_title">"Alarm:"</string> -->
+<!-- 	<string name="sharelocation_msg">"[SOS, EMERGENCY, HELP]\n112 ANRUFEN / PLEASE CALL 112\nDas ist meine Position: / This is my location:\nVerluste/Casualties : 1"</string> -->
+<!-- 	<string name="sharelocation_emergencybtn">"Position senden mit Nachrichtensignal"</string> -->
+<!-- 	<string name="sharelocation_export">"Export und sende meine Position"</string> -->
+<!-- 	<string name="sharelocation_import">"Import poscion als POI erhalten"</string> -->
+<!-- 	<string name="sharelocation_import_btn">"Import als POI"</string> -->
+	
+</resources>

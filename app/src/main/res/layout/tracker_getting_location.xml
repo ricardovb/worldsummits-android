@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/linearLayoutGettingLocation"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:orientation="vertical"
+    android:paddingLeft="20dp"
+    android:paddingRight="20dp">
+
+    <TextView
+        android:id="@+id/textViewMsg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical|center_horizontal"
+        android:layout_marginTop="@dimen/text_setloc_margin_top"
+        android:gravity="center"
+        android:text="@string/app_main_location_btntryget"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textColor="@color/white" />
+
+    <TextView
+        android:id="@+id/textViewMsgDetails"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical|center_horizontal"
+        android:gravity="center"
+        android:text=""
+        android:textAppearance="?android:attr/textAppearanceSmall"
+        android:textColor="@color/white_alpha35" />
+
+
+    <ImageView
+        android:id="@+id/blankImageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical|center_horizontal"
+        android:src="@drawable/getting_position_00" />
+
+    <Button
+        android:id="@+id/settingsButton"
+        style="@style/DashboardButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="25dip"
+        android:background="@android:color/transparent"
+        android:drawableTop="@drawable/dashboard_button_settings"
+        android:text="@string/menu_settings"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/buttonCancelLocaton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="20dip"
+        android:background="@android:color/transparent"
+        android:drawableTop="@drawable/button_cancelloc"
+        android:gravity="center"
+        android:text="@string/tracker_cancelgetlocation"
+        android:textColor="@color/white" />
+
+</LinearLayout>

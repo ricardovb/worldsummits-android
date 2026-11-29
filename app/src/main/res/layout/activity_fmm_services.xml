@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/fmmactivitiback"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="92dp">
+
+        <LinearLayout
+            android:id="@+id/linearLayout2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="50dp"
+            android:paddingLeft="25dp"
+            android:paddingRight="25dp"
+            android:paddingTop="15dp">
+
+            <Button
+                android:id="@+id/dashboard_button_accidente"
+                style="@style/RoundBlueButton"
+                android:drawableLeft="@drawable/dashboard_button_accidente"
+                android:drawableStart="@drawable/dashboard_button_accidente"
+                android:background="@drawable/button_round_red_fmm"
+                android:text="@string/fmm_accidente"
+                android:textColor="@color/red_alphaFMM" />
+
+            <Button
+                android:id="@+id/dashboard_button_formacion"
+                style="@style/RoundBlueButton"
+                android:drawableLeft="@drawable/dashboard_button_formacion"
+                android:drawableStart="@drawable/dashboard_button_formacion"
+                android:background="@drawable/button_round_red_fmm"
+                android:text="@string/fmm_formacion"
+                android:textColor="@color/red_alphaFMM" />
+
+            <Button
+                android:id="@+id/dashboard_button_altitud"
+                style="@style/RoundBlueButton"
+                android:drawableLeft="@drawable/dashboard_button_altitud"
+                android:drawableStart="@drawable/dashboard_button_altitud"
+                android:background="@drawable/button_round_red_fmm"
+                android:text="@string/fmm_altitud"
+                android:textColor="@color/red_alphaFMM" />
+
+            <Button
+                android:id="@+id/dashboard_button_redessociales"
+                style="@style/RoundBlueButton"
+                android:drawableLeft="@drawable/dashboard_button_redessociales"
+                android:drawableStart="@drawable/dashboard_button_redessociales"
+                android:background="@drawable/button_round_red_fmm"
+                android:text="@string/fmm_redessociales"
+                android:textColor="@color/red_alphaFMM" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/textViewNews"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/fmm_service_text_height"
+        android:layout_gravity="bottom"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:padding="@dimen/fmm_service_text_padding"
+        android:textColor="@android:color/black"
+        android:textColorLink="@android:color/black"
+        android:textSize="15sp"/>
+
+</FrameLayout>

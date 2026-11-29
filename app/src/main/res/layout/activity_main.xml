@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/empty480x800"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/linearLayoutAd"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:gravity="right|bottom"
+        android:orientation="vertical"/>
+
+    <!--TOOLBAR-->
+    <include layout="@layout/toolbar_main" />
+    <LinearLayout
+        android:id="@+id/linearShadow"
+        android:layout_width="match_parent"
+        android:layout_height="5dp"
+        android:background="@drawable/gradient_shadow"
+        android:orientation="vertical"
+        android:layout_marginTop="56dp"
+        />
+    <!--END TOOLBAR-->
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/linearLayoutAd"
+        android:layout_marginTop="58dp">
+
+        <LinearLayout
+            android:id="@+id/linearLayout2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="25dp"
+            android:paddingLeft="25dp"
+            android:paddingRight="25dp"
+            android:paddingTop="15dp">
+
+            <Button
+                android:id="@+id/dashboard_button_play"
+                style="@style/RoundBlueButton"
+                android:drawableLeft="@drawable/dashboard_button_play"
+                android:drawableStart="@drawable/dashboard_button_play"
+                android:text="@string/activity_play" />
+
+            <Button
+                android:id="@+id/dashboard_button_track"
+                style="@style/RoundBlueButton"
+                android:drawableLeft="@drawable/dashboard_button_track"
+                android:drawableStart="@drawable/dashboard_button_track"
+                android:text="@string/activity_track" />
+
+            <Button
+                android:id="@+id/dashboard_button_track_recording"
+                style="@style/RoundBlueButton"
+                android:drawableLeft="@drawable/dashboard_button_track_recording"
+                android:drawableStart="@drawable/dashboard_button_track_recording"
+                android:background="@drawable/button_round_red_stroke"
+                android:text="@string/tracker_recording"
+                android:visibility="gone"/>
+
+            <Button
+                android:id="@+id/dashboard_button_routes"
+                style="@style/RoundBlueButton"
+                android:drawableLeft="@drawable/dashboard_button_routes"
+                android:drawableStart="@drawable/dashboard_button_routes"
+                android:text="@string/menu_routes" />
+
+            <Button
+                android:id="@+id/dashboard_button_suggest"
+                style="@style/RoundBlueButton"
+                android:drawableLeft="@drawable/dashboard_button_suggest"
+                android:drawableStart="@drawable/dashboard_button_suggest"
+                android:text="@string/suggest_activity_title" />
+
+            <Button
+                android:id="@+id/dashboard_button_sharelocation"
+                style="@style/RoundBlueButton"
+                android:drawableLeft="@drawable/dashboard_button_sharelocation"
+                android:drawableStart="@drawable/dashboard_button_sharelocation"
+                android:text="@string/routenavigatoractivity_sharelocation" />
+
+            <Button
+                android:id="@+id/dashboard_button_fmmservices"
+                style="@style/RoundBlueButton"
+                android:drawableLeft="@drawable/dashboard_button_fmm"
+                android:drawableStart="@drawable/dashboard_button_fmm"
+                android:text="@string/menu_fmmservices"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/dashboard_button_expansions"
+                style="@style/RoundBlueButton"
+                android:drawableLeft="@drawable/icon_pro"
+                android:drawableStart="@drawable/icon_pro"
+                android:drawablePadding="35dp"
+                android:paddingLeft="46dp"
+                android:paddingStart="46dp"
+                android:text="@string/expansions_activity_wspro_name" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <RelativeLayout
+        android:id="@+id/headerContainer"
+        android:layout_width="match_parent"
+        android:layout_height="280dp"
+        android:background="#EEEEEE"
+        android:visibility="gone">
+
+        <FrameLayout
+            android:id="@+id/webViewPlaceholder"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"></FrameLayout>
+
+        <ImageButton
+            android:id="@+id/imageButtonHideHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentTop="true"
+            android:background="@drawable/close" />
+
+    </RelativeLayout>
+</RelativeLayout>

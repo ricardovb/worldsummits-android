@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources tools:ignore="MissingTranslation" xmlns:tools="http://schemas.android.com/tools">
+
+    <string-array name="timeout">
+        <item name="30">30 secondi</item>
+        <item name="45">45 secondi</item>
+        <item name="60">1 minuti</item>
+        <item name="90">90 secondi</item>
+        <item name="120">2 minuti</item>
+        <item name="180">3 minuti</item>
+    </string-array>
+
+    <string-array name="point_type_arrays">
+        <item>Cime</item>
+        <item>Cura Rifugio</item>
+        <item>Rifugio</item>
+        <item>Bivac coperto</item>
+        <item>Bivac</item>
+        <item>Fontana di acqua</item>
+        <item>Parcheggio</item>
+        <item>Area Camping</item>
+        <item>Area di rischio</item>
+		<item>Passo di montagna</item>
+        <item>Gazebo</item>
+        <item>Ponte</item>
+        <item>Incrocio</item>
+        <item>Informazioni</item>
+    </string-array>
+    
+    <string-array name="route_dificulties_arrays">
+        <item>(F) Facile</item>
+        <item>(F+) Facile +</item>
+        <item>(PD) Non troppo difficile</item>
+        <item>(PD+) Non troppo difficile +</item>
+        <item>(AD) Un po difficile</item>
+        <item>(AD+) Un po difficile +</item>
+        <item>(D) Difficile</item>
+        <item>(D +) Difficile +</item>
+        <item>(MD) Molto difficile</item>
+        <item>(MD +) Molto difficile +</item>
+        <item>(ED) Estremamente difficile</item>
+        <item>(ED +) Estremamente difficile +</item>
+        <item>(ABO) Abominevole</item>
+        <item>(ABO +) Abominevole +</item>
+    </string-array>
+   
+    <string-array name="route_dificulties_arrays_desc">
+        <item>Orecchini (roccia, neve e / o ghiaccio) con pendenze moderate, sempre al di sotto del 45%, pari corso (nella neve, a volte con piccozza). IIº arrampica facilmente grado. Alcune sezioni in crepe Glacier. Alpinisti esperti possono salire senza corda.</item>
+        <item>Orecchini (roccia, neve e / o ghiaccio) con pendenze moderate, sempre al di sotto del 45%, pari corso (nella neve, a volte con piccozza). IIº arrampica facilmente grado. Alcune sezioni in crepe Glacier. Alpinisti esperti possono salire senza corda.</item>
+        <item>"Orecchini (roccia, neve e / o ghiaccio) con pendenze sempre superiori al 45%, anche se salire a piedi. Bordi e creste strette e aria. Salite di qualche difficoltà, a IIIº grado. Ghiacciai incrinato. L'uso della corda può essere necessaria più di una occasione."</item>
+        <item>"Orecchini (roccia, neve e / o ghiaccio) con pendenze sempre superiori al 45%, anche se salire a piedi. Bordi e creste strette e aria. Salite di qualche difficoltà, a IIIº grado. Ghiacciai incrinato. L'uso della corda può essere necessaria più di una occasione."</item>
+        <item>Orecchini lunghi (roccia, neve e / o ghiaccio) con pendenze sempre superiori al 50%, anche se possono salire a piedi. Bordi e creste stretti spazi pubblicitari. Salite di media difficoltà, anche in terreno verticale, e gradi IVº IIIº. Molto cracking e ghiacciai complicate. Uso obbligatorio di corda. Solo per alpinisti esperti.</item>
+        <item>Orecchini lunghi (roccia, neve e / o ghiaccio) con pendenze sempre superiori al 50%, anche se possono salire a piedi. Bordi e creste stretti spazi pubblicitari. Salite di media difficoltà, anche in terreno verticale, e gradi IVº IIIº. Molto cracking e ghiacciai complicate. Uso obbligatorio di corda. Solo per alpinisti esperti.</item>
+        <item>Climbing mantenuta sia roccia (spesso IVº), ghiaccio o neve.</item>
+        <item>Climbing mantenuta sia roccia (spesso IVº), ghiaccio o neve.</item>
+        <item>"Salite tecniche complicate e salite in qualsiasi terreno, essendo in grado di raggiungere fino al grado V dell'arrampicata tradizionale. Notevole lunghezza. Limitare sospeso laurea. Molto alta esposizione. Richiesto un sacco di tecnica. In località remote."</item>
+        <item>"Salite tecniche complicate e salite in qualsiasi terreno, essendo in grado di raggiungere fino al grado V dell'arrampicata tradizionale. Notevole lunghezza. Limitare sospeso laurea. Molto alta esposizione. Richiesto un sacco di tecnica. In località remote."</item>
+        <item>Difficoltà Extreme con enorme esposizione, di lunga durata, in località remote.</item>
+        <item>Difficoltà Extreme con enorme esposizione, di lunga durata, in località remote.</item>
+        <item>Estremamente difficile e pericoloso.</item>
+        <item>Estremamente difficile e pericoloso.</item>
+    </string-array>
+    
+   	<string-array name="locationAccuracy">
+        <item name="1">Molto accurata, elevato consumo della batteria</item>
+        <item name="2">Precisione normale, normale consumo di batteria</item>
+        <item name="3">Bassa precisione, il consumo di batteria scarica</item>
+    </string-array>
+
+    <string-array name="offlineMapsQuality">
+        <item name="LOW">Bassa qualità</item>
+        <item name="MEDIUM">Qualità media</item>
+        <item name="HIGH">Alta qualità</item>
+    </string-array>
+
+</resources>

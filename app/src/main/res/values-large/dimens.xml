@@ -1,0 +1,17 @@
+<resources>
+
+    <dimen name="version_margin_top">100dip</dimen>
+    <dimen name="dashboard_margin_top">-80dip</dimen>
+
+    <dimen name="text_setloc_margin_top">95dip</dimen>
+    <dimen name="dashboard_setloc_margin_top">-99dip</dimen>
+
+    <dimen name="text_setlocgps_margin_top">150dip</dimen>
+
+    <dimen name="main_margin_top">125dip</dimen>
+
+    <dimen name="fmm_service_text_height">80dip</dimen>
+    <dimen name="fmm_service_text_padding">17dip</dimen>
+    <dimen name="fmm_service_text_size">15dip</dimen>
+
+</resources>

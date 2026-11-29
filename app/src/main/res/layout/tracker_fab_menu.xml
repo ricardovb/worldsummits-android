@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/fabMenuPanel"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@color/darkblue_alpha85"
+    android:clickable="true"
+    android:focusable="true"
+    android:orientation="vertical"
+    android:visibility="visible">
+
+    <ImageButton
+        android:id="@+id/fabMenuClose"
+        style="@style/Widget.AppCompat.ImageButton"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_gravity="end"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="11dp"
+        android:layout_marginRight="11dp"
+        android:background="@drawable/fab_button"
+        android:padding="10dp"
+        android:scaleType="fitCenter"
+        app:srcCompat="@android:drawable/ic_menu_close_clear_cancel" />
+
+    <Button
+        android:id="@+id/fabShowViewer"
+        style="@style/FabButton"
+        android:drawableEnd="@drawable/button_showviewer"
+        android:drawableRight="@drawable/button_showviewer"
+        android:text="@string/activity_play" />
+
+    <Button
+        android:id="@+id/fabPhoto"
+        style="@style/FabButton"
+        android:drawableEnd="@drawable/button_camera_small"
+        android:drawableRight="@drawable/button_camera_small"
+        android:text="@string/upload_content_dialog_camera" />
+
+    <Button
+        android:id="@+id/fabSuggestPoi"
+        style="@style/FabButton"
+        android:drawableEnd="@drawable/button_suggest_poi"
+        android:drawableRight="@drawable/button_suggest_poi"
+        android:text="@string/suggest_activity_title" />
+
+
+    <Button
+        android:id="@+id/fabEditDesc"
+        style="@style/FabButton"
+        android:drawableEnd="@drawable/button_editdesc"
+        android:drawableRight="@drawable/button_editdesc"
+        android:text="@string/tracker_editdescription" />
+
+    <Button
+        android:id="@+id/fabGMaps"
+        style="@style/FabButton"
+        android:drawableEnd="@drawable/button_maps"
+        android:drawableRight="@drawable/button_maps"
+        android:text="@string/tracker_map_google" />
+
+    <Button
+        android:id="@+id/fabMapsSettings"
+        style="@style/FabButton"
+        android:drawableEnd="@drawable/button_settings"
+        android:drawableRight="@drawable/button_settings"
+        android:text="@string/menu_settings" />
+
+    <Button
+        android:id="@+id/fabRollback"
+        style="@style/FabButton"
+        android:layout_height="84dp"
+        android:background="@drawable/button_round_red_stroke"
+        android:drawableEnd="@drawable/button_rollback"
+        android:drawableRight="@drawable/button_rollback"
+        android:text="@string/routenavigatoractivity_title" />
+
+</LinearLayout>

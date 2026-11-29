@@ -1,0 +1,22 @@
+<resources>
+    
+    <dimen name="version_margin_top">50dip</dimen>
+    <dimen name="dashboard_margin_top">-30dip</dimen>
+    
+    <dimen name="text_setloc_margin_top">35dip</dimen>
+    <dimen name="dashboard_setloc_margin_top">-37dip</dimen>
+    
+    <dimen name="main_margin_top">45dip</dimen>
+    
+    <dimen name="fmm_service_text_height">44dip</dimen>
+    <dimen name="fmm_service_text_padding">8dip</dimen>
+    <dimen name="fmm_service_text_size">10dip</dimen>
+
+    <dimen name="wspro_expansions_included_margin_top">4dp</dimen>
+    <dimen name="wspro_linearPurchaseFull_padding_bottom">8dp</dimen>
+    <dimen name="wspro_expansion_height">64dp</dimen>
+
+    <dimen name="main_buttons_text_size">15sp</dimen>
+    <dimen name="toolbar_icon_size">24dp</dimen>
+    <dimen name="toolbar_appname_width">96dp</dimen>
+</resources>

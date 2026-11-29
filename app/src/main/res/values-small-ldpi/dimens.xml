@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="wspro_expansions_included_margin_top">4dp</dimen>
+    <dimen name="wspro_linearPurchaseFull_padding_bottom">8dp</dimen>
+    <dimen name="wspro_expansion_height">64dp</dimen>
+
+    <dimen name="main_buttons_text_size">15sp</dimen>
+    <dimen name="toolbar_icon_size">24dp</dimen>
+    <dimen name="toolbar_appname_width">96dp</dimen>
+</resources>

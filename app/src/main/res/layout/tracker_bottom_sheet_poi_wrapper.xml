@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/trackerBottomSheetPoiWrapper"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bottom_sheet"
+    android:paddingTop="0dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:orientation="vertical">
+
+    <ImageButton
+        android:id="@+id/btnBottomSheetClosePoi"
+        style="@style/Widget.AppCompat.ImageButton"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/fab_button"
+        android:gravity="center"
+        app:srcCompat="@android:drawable/arrow_down_float" />
+
+    <ScrollView
+        android:id="@+id/linearLayoutScroll"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+
+        <LinearLayout
+            android:id="@+id/linearLayoutInnerScroll"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <include layout="@layout/tracker_bottom_sheet_poi"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

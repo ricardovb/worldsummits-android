@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/trackerBottomSheetPoi"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingBottom="20dp">
+
+    <ImageView
+        android:id="@+id/poiImage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="6dip"
+        android:layout_marginEnd="6dip"
+        android:src="@drawable/refugiocuidado"
+        android:layout_gravity="top"
+        />
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="0dip"
+        android:layout_height="wrap_content"
+        android:layout_weight="8"
+        android:layout_marginLeft="14dp"
+        android:layout_marginStart="14dp">
+
+        <TextView
+            android:id="@+id/poiname"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Refugio de Goriz 2400m"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="@color/primary_dark"
+            />
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/poiDirections"
+                style="@style/FabButton"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginRight="60dp"
+                android:layout_marginEnd="60dp"
+                android:gravity="start"
+                android:drawableStart="@android:drawable/ic_menu_directions"
+                android:drawableLeft="@android:drawable/ic_menu_directions"
+                android:text="@string/menu_directions"/>
+
+            <Button
+                android:id="@+id/poiMore"
+                style="@style/FabButton"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginRight="60dp"
+                android:layout_marginEnd="60dp"
+                android:gravity="start"
+                android:drawableStart="@android:drawable/ic_menu_info_details"
+                android:drawableLeft="@android:drawable/ic_menu_info_details"
+                android:text="@string/menu_more" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

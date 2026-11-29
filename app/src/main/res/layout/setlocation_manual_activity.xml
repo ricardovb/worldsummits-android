@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:orientation="vertical"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+	android:background="#1057a5">
+
+    <ScrollView
+	       android:id="@+id/linearLayoutScroll"
+	       android:layout_width="fill_parent"
+	       android:layout_height="fill_parent">
+	    
+	    <LinearLayout
+		        android:id="@+id/linearLayoutSetLocation"
+		        android:layout_width="fill_parent"
+		        android:layout_height="fill_parent"
+		        android:orientation="vertical"
+		        android:paddingTop="20dp"
+		        android:paddingRight="20dp"
+		        android:paddingLeft="20dp">
+
+					<TextView
+					    android:id="@+id/textViewSet5"
+					    android:layout_width="wrap_content"
+					    android:layout_height="wrap_content"
+					    android:text="@string/main_activity_set_location_desc"
+					    android:textAppearance="?android:attr/textAppearanceMedium"
+					    android:textColor="@color/white"/>
+					
+      		        <LinearLayout
+		            android:id="@+id/linearLayoutSetLat"
+		            android:layout_width="fill_parent"
+		            android:layout_height="wrap_content"
+		            android:paddingTop="10dp">
+	
+			            <TextView
+			                android:id="@+id/TextViewSetLat"
+			                android:layout_width="wrap_content"
+			                android:layout_height="wrap_content"
+			                android:text="@string/main_activity_location_lat"
+			                android:textAppearance="?android:attr/textAppearanceMedium"
+			                android:layout_weight="0.12"
+			                android:textColor="@color/white"/>
+
+			            <EditText
+			                android:id="@+id/editTextSetLat"
+			                android:layout_width="wrap_content"
+			                android:layout_height="wrap_content"
+			                android:layout_weight="1"
+			                android:text="@string/app_main_location_deflocation_lat"
+							android:inputType="numberDecimal|numberSigned"
+							android:textColor="@color/white">
+
+			                <requestFocus />
+			            </EditText>
+	
+			        </LinearLayout>
+		        	<LinearLayout
+		            android:id="@+id/linearLayoutSetLon"
+		            android:layout_width="fill_parent"
+		            android:layout_height="wrap_content"
+		            android:paddingTop="10dp">
+	
+			            <TextView
+			                android:id="@+id/TextViewSetLon"
+			                android:layout_width="wrap_content"
+			                android:layout_height="wrap_content"
+			                android:text="@string/main_activity_location_lon"
+			                android:textAppearance="?android:attr/textAppearanceMedium"
+			                android:layout_weight="0.08"
+			                android:textColor="@color/white"/>
+			            
+			            <EditText
+			                android:id="@+id/editTextSetLon"
+			                android:layout_width="wrap_content"
+			                android:layout_height="wrap_content"
+			                android:layout_weight="1"
+			                android:text="@string/app_main_location_deflocation_long"
+							android:inputType="numberDecimal|numberSigned"
+							android:textColor="@color/white">
+
+			                <requestFocus />
+			            </EditText>
+	
+			        </LinearLayout>
+			        <LinearLayout
+		            android:id="@+id/linearLayoutSetAlt"
+		            android:layout_width="fill_parent"
+		            android:layout_height="wrap_content"
+		            android:paddingTop="10dp">
+	
+			            <TextView
+			                android:id="@+id/TextViewSetAlt"
+			                android:layout_width="wrap_content"
+			                android:layout_height="wrap_content"
+			                android:text="@string/main_activity_location_alt"
+			                android:textAppearance="?android:attr/textAppearanceMedium"
+			                android:layout_weight="0.14"
+			                android:textColor="@color/white"/>
+			            
+			            <EditText
+			                android:id="@+id/editTextSetAlt"
+			                android:layout_width="wrap_content"
+			                android:layout_height="wrap_content"
+			                android:layout_weight="1"
+			                android:text="@string/app_main_location_deflocation_alt"
+			                android:inputType="number"
+							android:textColor="@color/white">
+
+			                <requestFocus />
+			            </EditText>
+	
+			        </LinearLayout>
+					<LinearLayout
+		            android:id="@+id/linearLayoutSetRef"
+		            android:layout_width="fill_parent"
+		            android:layout_height="wrap_content"
+		            android:paddingTop="10dp"
+		            android:gravity="right">"
+
+		            <Button
+		                android:id="@+id/buttonSetLocationOnError"
+		                android:layout_width="wrap_content"
+		                android:layout_height="wrap_content"
+		                android:text="@string/main_activity_set_location"
+		                android:layout_weight="0.36"/>
+
+		            <Button
+		                android:id="@+id/buttonSetLocBack"
+		                android:layout_width="wrap_content"
+		                android:layout_height="wrap_content"
+		                android:layout_weight="0.67"
+		                android:text="@string/back" />
+
+					</LinearLayout>
+		    </LinearLayout>
+		 
+	</ScrollView>      
+    
+</RelativeLayout>

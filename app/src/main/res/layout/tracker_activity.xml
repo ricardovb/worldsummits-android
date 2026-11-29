@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/empty480x800"
+    android:orientation="vertical"
+    android:id="@+id/TrackerRootView"
+    tools:context=".TrackerActivity">
+
+	<include layout="@layout/tracker_getting_location" android:visibility="gone"/>
+
+	<LinearLayout
+		android:id="@+id/linearLayoutReady"
+		android:layout_width="fill_parent"
+		android:layout_height="fill_parent"
+		android:orientation="vertical">
+
+		<include layout="@layout/tracker_location_ready" android:visibility="gone"/>
+
+		<include layout="@layout/tracker_recording" />
+
+	</LinearLayout>
+
+</LinearLayout >

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:orientation="vertical"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+	android:keepScreenOn="true"
+	android:background="@drawable/empty480x800">
+    	
+    <LinearLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:orientation="vertical" >
+    	    
+   	    <ProgressBar
+	        android:id="@+id/webprogressbar"
+	        style="@android:style/Widget.ProgressBar.Horizontal"
+	        android:layout_width="fill_parent"
+	        android:layout_height="25dp"
+	        android:layout_margin="5dp"
+	        android:visibility="gone"/>
+    	    
+		<FrameLayout android:id="@+id/webViewPlaceholder"
+		    android:layout_width="fill_parent"
+		    android:layout_height="fill_parent"
+		/>
+	
+	</LinearLayout>
+    
+</RelativeLayout>

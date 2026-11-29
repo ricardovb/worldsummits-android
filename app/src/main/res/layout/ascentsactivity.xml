@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:orientation="vertical"
+android:layout_width="fill_parent"
+android:layout_height="fill_parent"
+android:background="@drawable/empty480x800">
+	
+    <LinearLayout
+        android:id="@+id/linearLayoutAd"
+		android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="vertical"
+        android:gravity="right|bottom" >
+   	</LinearLayout>  
+    
+	<LinearLayout
+	   android:orientation="vertical"
+	   android:layout_width="fill_parent"
+	   android:layout_height="fill_parent"
+	   android:layout_above="@+id/linearLayoutAd"
+	   >
+   		<TextView
+		   android:id="@+id/textView7"
+		   android:layout_width="wrap_content"
+		   android:layout_height="wrap_content"
+		   android:text="@string/ascents_title"
+		   android:textAppearance="?android:attr/textAppearanceMedium"
+		   android:textColor="@color/white"
+		   />
+		<ListView
+		    android:id="@+id/android:list"
+		    android:layout_width="fill_parent"
+		    android:layout_height="fill_parent"
+		    />
+		<TextView
+		    android:id="@+id/android:empty"
+		    android:layout_width="fill_parent"
+		    android:layout_height="fill_parent"
+		    android:text="@string/ascents_no_ascents"
+		    android:textColor="@color/white"/>
+		
+	</LinearLayout>
+    	
+</RelativeLayout>

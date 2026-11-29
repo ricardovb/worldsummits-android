@@ -1,0 +1,38 @@
+<resources>
+
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_medium">8dp</dimen>
+    <dimen name="padding_large">16dp</dimen>
+
+    <dimen name="version_margin_top">58dip</dimen>
+    <dimen name="dashboard_margin_top">-30dip</dimen>
+    
+    <dimen name="text_setloc_margin_top">55dip</dimen>
+    <dimen name="dashboard_setloc_margin_top">-57dip</dimen>
+    
+    <dimen name="text_setlocgps_margin_top">100dip</dimen>
+    
+    <dimen name="main_margin_top">75dip</dimen>
+    
+    <dimen name="fmm_service_text_height">62dip</dimen>
+    <dimen name="fmm_service_text_padding">15dip</dimen>
+    <dimen name="fmm_service_text_size">15dip</dimen>
+
+    <dimen name="wspro_expansions_included_margin_top">24dp</dimen>
+    <dimen name="wspro_linearPurchaseFull_padding_bottom">36dp</dimen>
+    <dimen name="wspro_expansion_height">74dp</dimen>
+
+    <dimen name="main_buttons_text_size">18sp</dimen>
+    <dimen name="toolbar_icon_size">36dp</dimen>
+    <dimen name="toolbar_appname_width">148dp</dimen>
+
+
+    <dimen name="standard_55">55dp</dimen>
+    <dimen name="standard_105">105dp</dimen>
+    <dimen name="standard_155">155dp</dimen>
+    <dimen name="standard_210">210dp</dimen>
+    <dimen name="standard_265">265dp</dimen>
+    <dimen name="standard_320">320dp</dimen>
+    <dimen name="standard_375">375dp</dimen>
+
+</resources>

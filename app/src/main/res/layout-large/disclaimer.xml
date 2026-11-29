@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:background="#1057a5"
+    android:layout_height="fill_parent">
+
+    <ScrollView
+        android:id="@+id/linearLayoutScroll"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@+id/linearLayoutDisclaimer"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:paddingLeft="20dp"
+                android:paddingRight="20dp"
+                android:paddingTop="20dp">
+
+                <TextView
+                    android:id="@+id/textView7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/disclaimer_activity_title"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textSize="35dp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white" />
+
+                <TextView
+                    android:id="@+id/textView44"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingBottom="10dp"
+                    android:text="@string/disclaimer_activity_desc"
+                    android:textAppearance="?android:attr/textAppearanceMedium"
+                    android:textSize="25sp"
+                    android:textColor="@color/white" />
+
+                <TextView
+                    android:id="@+id/textView9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/disclaimer_activity_cover"
+                    android:textAppearance="?android:attr/textAppearanceMedium"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white" />
+
+                <LinearLayout
+                    android:id="@+id/linearLayoutMsg"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:gravity="bottom"
+                    android:paddingTop="2dp">
+
+                    <CheckBox
+                        android:id="@+id/checkShowDisclaimerAgain"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom"
+                        android:checked="true"
+                        android:text="@string/disclaimer_activity_checkbox"
+                        android:textSize="25sp"
+                        android:textColor="@color/white" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linearLayoutRef1"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:gravity="right"
+                    android:paddingTop="10dp">
+
+                    <Button
+                        android:id="@+id/buttonSettings"
+                        android:layout_width="wrap_content"
+                        android:drawableLeft="@drawable/settings"
+                        android:minWidth="240dp"
+                        android:layout_height="60dip"
+                        android:text="@string/menu_settings"
+                        android:textSize="25sp" />
+
+                    <Button
+                        android:id="@+id/buttonContinue"
+                        android:layout_width="wrap_content"
+                        android:layout_gravity="right"
+                        android:layout_height="60dip"
+                        android:drawableRight="@drawable/map_right"
+                        android:minWidth="240dp"
+                        android:text="@string/disclaimer_activity_btncontinue"
+                        android:textSize="25sp">
+
+                    </Button>
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </LinearLayout>
+
+    </ScrollView>
+</FrameLayout>

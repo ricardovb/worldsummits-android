@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory
+        android:title="@string/app_om_tackersettings"
+        android:key="general_category">
+
+        <CheckBoxPreference
+            android:key="offlineMapsEnabled"
+            android:title="@string/app_om_tackersettings_enabled"
+            android:summary="@string/app_om_tackersettings_enabled_desc"
+            android:defaultValue="true" />
+
+        <ListPreference
+            android:key="offlineMaps_MapType"
+            android:title="@string/app_om_tackersettings_source"
+            android:summary="@string/app_om_tackersettings_source_desc" />
+
+        <ListPreference
+            android:key="offlineMaps_MapQuality"
+            android:title="@string/app_om_tackersettings_quality"
+            android:summary="@string/app_om_tackersettings_quality_desc"
+            android:defaultValue="MEDIUM"
+            android:entries="@array/offlineMapsQuality"
+            android:entryValues="@array/offlineMapsQualityValues" />
+
+        <CheckBoxPreference
+            android:key="offlineMapsOnFlyEnabled"
+            android:title="@string/app_om_tackersettings_onfly"
+            android:summary="@string/app_om_tackersettings_onfly_desc"
+            android:defaultValue="true" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

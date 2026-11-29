@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources tools:ignore="MissingTranslation" xmlns:tools="http://schemas.android.com/tools">
+
+<!--     <string-array name="maxSummitsValues"> -->
+<!--         <suggest_dialog name="5">5</suggest_dialog> -->
+<!--         <suggest_dialog name="10">10</suggest_dialog> -->
+<!--         <suggest_dialog name="20">20</suggest_dialog> -->
+<!--         <suggest_dialog name="50">50</suggest_dialog> -->
+<!--         <suggest_dialog name="100">100</suggest_dialog> -->
+<!--         <suggest_dialog name="250">250</suggest_dialog> -->
+<!--         <suggest_dialog name="500">500</suggest_dialog> -->
+<!--     </string-array> -->
+
+<!--     <string-array name="timeout"> -->
+<!--         <suggest_dialog name="30">30 Segundos</suggest_dialog> -->
+<!--         <suggest_dialog name="45">45 Segundos</suggest_dialog> -->
+<!--         <suggest_dialog name="60">1 Minuto</suggest_dialog> -->
+<!--         <suggest_dialog name="90">90 Segundos</suggest_dialog> -->
+<!--         <suggest_dialog name="120">2 Minutos</suggest_dialog> -->
+<!--         <suggest_dialog name="180">3 Minutos</suggest_dialog> -->
+<!--     </string-array> -->
+
+<!--     <string-array name="timeoutValues"> -->
+<!--         <suggest_dialog name="30">30000</suggest_dialog> -->
+<!--         <suggest_dialog name="45">45000</suggest_dialog> -->
+<!--         <suggest_dialog name="60">60000</suggest_dialog> -->
+<!--         <suggest_dialog name="90">90000</suggest_dialog> -->
+<!--         <suggest_dialog name="120">120000</suggest_dialog> -->
+<!--         <suggest_dialog name="180">180000</suggest_dialog> -->
+<!--     </string-array> -->
+
+<!--     <string-array name="summitDensity"> -->
+<!--         <suggest_dialog name="1">Weit auseinanderSpitzen</suggest_dialog> -->
+<!--         <suggest_dialog name="3">Remote-Spitzen</suggest_dialog> -->
+<!--         <suggest_dialog name="5">Normal</suggest_dialog> -->
+<!--         <suggest_dialog name="7">überlappenden Peaks</suggest_dialog> -->
+<!--         <suggest_dialog name="10">Sehr überlappenden Peaks</suggest_dialog> -->
+<!--     </string-array> -->
+
+<!--     <string-array name="summitDensityValues"> -->
+<!--         <suggest_dialog name="1">1</suggest_dialog> -->
+<!--         <suggest_dialog name="3">3</suggest_dialog> -->
+<!--         <suggest_dialog name="5">5</suggest_dialog> -->
+<!--         <suggest_dialog name="7">7</suggest_dialog> -->
+<!--         <suggest_dialog name="10">10</suggest_dialog> -->
+<!--     </string-array> -->
+
+<!--     <string-array name="point_type_arrays"> -->
+<!--         <suggest_dialog>Gipfel</suggest_dialog> -->
+<!--         <suggest_dialog>Shelter Pflege</suggest_dialog> -->
+<!--         <suggest_dialog>Shelter</suggest_dialog> -->
+<!--         <suggest_dialog>Bivac bedeckt</suggest_dialog> -->
+<!--         <suggest_dialog>Bivac</suggest_dialog> -->
+<!--         <suggest_dialog>Wasserquelle</suggest_dialog> -->
+<!--         <suggest_dialog>Parkplatz</suggest_dialog> -->
+<!--         <suggest_dialog>Campingplatz</suggest_dialog> -->
+<!--         <suggest_dialog>Risikobereich</suggest_dialog> -->
+<!-- 		<suggest_dialog>Gebirgspass</suggest_dialog> -->
+<!--         <suggest_dialog>Lookout Bereich</suggest_dialog> -->
+<!--         <suggest_dialog>Brücke</suggest_dialog> -->
+<!--         <suggest_dialog>Kreuzung</suggest_dialog> -->
+<!--         <suggest_dialog>Information</suggest_dialog> -->
+<!--     </string-array> -->
+
+<!--     <string-array name="route_dificulties_arrays"> -->
+<!--         <suggest_dialog>(F) Unschwer</suggest_dialog> -->
+<!--         <suggest_dialog>(F+) Unschwer +</suggest_dialog> -->
+<!--         <suggest_dialog>(PD) Wenig schwierig</suggest_dialog> -->
+<!--         <suggest_dialog>(PD+) Wenig schwierig +</suggest_dialog> -->
+<!--         <suggest_dialog>(AD) Etwas schwierig</suggest_dialog> -->
+<!--         <suggest_dialog>(AD+) Etwas schwierig +</suggest_dialog> -->
+<!--         <suggest_dialog>(D) Schwer</suggest_dialog> -->
+<!--         <suggest_dialog>(D+) Schwer +</suggest_dialog> -->
+<!--         <suggest_dialog>(MD) Sehr schwierig</suggest_dialog> -->
+<!--         <suggest_dialog>(MD +) Sehr schwierig +</suggest_dialog> -->
+<!--         <suggest_dialog>(ED) Extrem schwierig</suggest_dialog> -->
+<!--         <suggest_dialog>(ED+) Extrem schwierig +</suggest_dialog> -->
+<!--         <suggest_dialog>(ABO) Abscheulich</suggest_dialog> -->
+<!--         <suggest_dialog>(ABO+) Abscheulich +</suggest_dialog> -->
+<!--     </string-array> -->
+
+<!--     <string-array name="route_dificulties_arrays_desc"> -->
+<!--         <suggest_dialog>Outstanding (Fels, Schnee und / oder Eis) mit mittelschwerer Piste, immer unter 45%, die Fortschritte (manchmal mit Eispickel in Schnee) betrug. Leicht zu Grad steigt IIº. Einige Abschnitte in crevassed Gletscher. Erfahrene Bergsteiger können ohne Seil erklimmen.</suggest_dialog> -->
+<!--         <suggest_dialog>Outstanding (Fels, Schnee und / oder Eis) mit mittelschwerer Piste, immer unter 45%, die Fortschritte (manchmal mit Eispickel in Schnee) betrug. Leicht zu Grad steigt IIº. Einige Abschnitte in crevassed Gletscher. Erfahrene Bergsteiger können ohne Seil erklimmen.</suggest_dialog> -->
+<!--         <suggest_dialog>Outstanding (Fels, Schnee und / oder Eis) mit steilen Hängen immer überlegen bis 45%, obwohl bis Fuß. Kanten und schmalen Rücken und Luft. Anstiege von einigen Schwierigkeiten, auf Maß IIIº. Glaciers geknackt. Verwendung des Seils kann in mehr als einer Gelegenheit erforderlich.</suggest_dialog> -->
+<!--         <suggest_dialog>Outstanding (Fels, Schnee und / oder Eis) mit steilen Hängen immer überlegen bis 45%, obwohl bis Fuß. Kanten und schmalen Rücken und Luft. Anstiege von einigen Schwierigkeiten, auf Maß IIIº. Glaciers geknackt. Verwendung des Seils kann in mehr als einer Gelegenheit erforderlich.</suggest_dialog> -->
+<!--         <suggest_dialog>Lange Pisten (Fels, Schnee und / oder Eis) mit steilen Hängen immer höher als 50%, obwohl sie bis zu gehen. Kanten und schmalen Rücken und Luft. Anstiege von mittlerer Schwierigkeit auch in vertikaler Gelände, IIIrd und IV Grad. Sehr geknackt und komplizierte Gletscher. Obligatorische Verwendung von Seil. Nur für erfahrene Bergsteiger.</suggest_dialog> -->
+<!--         <suggest_dialog>Lange Pisten (Fels, Schnee und / oder Eis) mit steilen Hängen immer höher als 50%, obwohl sie bis zu gehen. Kanten und schmalen Rücken und Luft. Anstiege von mittlerer Schwierigkeit auch in vertikaler Gelände, IIIrd und IV Grad. Sehr geknackt und komplizierte Gletscher. Obligatorische Verwendung von Seil. Nur für erfahrene Bergsteiger.</suggest_dialog> -->
+<!--         <suggest_dialog>Gehalten Klettern, sowohl im Fels (Frequently IVº), Eis oder Schnee.</suggest_dialog> -->
+<!--         <suggest_dialog>Gehalten Klettern, sowohl im Fels (Frequently IVº), Eis oder Schnee.</suggest_dialog> -->
+<!--         <suggest_dialog>Komplizierte technische Aufstiege und klettert auf jedem Terrain, in der Lage, auf die V. Stufe der traditionellen Klettern erreichen kann. Beträchtliche Länge. Begrenzen anhängigen Graduierung. Sehr hohe Exposition. Erforderte viel Technik. An entfernten Standorten.</suggest_dialog> -->
+<!--         <suggest_dialog>Komplizierte technische Aufstiege und klettert auf jedem Terrain, in der Lage, auf die V. Stufe der traditionellen Klettern erreichen kann. Beträchtliche Länge. Begrenzen anhängigen Graduierung. Sehr hohe Exposition. Erforderte viel Technik. An entfernten Standorten.</suggest_dialog> -->
+<!--         <suggest_dialog>Extreme Schwierigkeiten mit riesigen Exposition, langfristige, an entfernten Standorten.</suggest_dialog> -->
+<!--         <suggest_dialog>Extreme Schwierigkeiten mit riesigen Exposition, langfristige, an entfernten Standorten.</suggest_dialog> -->
+<!--         <suggest_dialog>Extrem schwierig und gefährlich.</suggest_dialog> -->
+<!--         <suggest_dialog>Extrem schwierig und gefährlich.</suggest_dialog> -->
+<!--     </string-array> -->
+
+<!--    	<string-array name="locationAccuracy"> -->
+<!--         <suggest_dialog name="1">Sehr genau, hohe Batterieverbrauch</suggest_dialog> -->
+<!--         <suggest_dialog name="2">Normale Genauigkeit normalen Verbrauch der Batterie</suggest_dialog> -->
+<!--         <suggest_dialog name="3">Geringe Genauigkeit, niedrigen Stromverbrauch</suggest_dialog> -->
+<!--     </string-array> -->
+    
+</resources>

@@ -1,0 +1,86 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/empty480x800"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/sharelocation_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/sharelocation_emergencybtn"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        />
+
+    <Button
+        android:id="@+id/buttonSendWarnLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/sharelocation_label"
+        style="@style/DefaultButton"
+        android:background="@drawable/button_round_red_alpha"
+        android:text="@string/routenavigatoractivity_sharelocation"
+        android:textSize="20sp"
+        android:layout_marginTop="12dp"
+        android:padding="20dp"
+        android:drawableLeft="@drawable/menu_parteaccidente"
+        android:textColor="@color/white"
+        android:drawableTint="@color/white"/>
+
+    <Button
+        android:id="@+id/buttonExportLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/buttonSendWarnLocation"
+        style="@style/DefaultButton"
+        android:layout_marginTop="36dp"
+        android:drawableLeft="@drawable/ic_file_upload_white_24dp"
+        android:gravity="start|center_vertical"
+        android:text="@string/sharelocation_export" />
+
+    <Button
+        android:id="@+id/buttonImportLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/buttonExportLocation"
+        style="@style/DefaultButton"
+        android:drawableLeft="@drawable/ic_file_download_white_24dp"
+        android:gravity="start|center_vertical"
+        android:text="@string/sharelocation_import" />
+
+    <RelativeLayout
+        android:id="@+id/bottomLayer"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/buttonImportLocation"
+        android:layout_marginTop="50dp"
+        android:padding="20dp"
+        style="@style/DefaultButton">
+
+        <ImageButton
+            android:id="@+id/sosButton"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_centerHorizontal="true"
+            android:background="@drawable/sos"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:id="@+id/sosText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/sosButton"
+            android:layout_centerHorizontal="true"
+            android:fontFamily="sans-serif-condensed-medium"
+            android:text="@string/try_sosflashlight"
+            android:textColor="@color/white"
+            android:textSize="35sp" />
+
+
+    </RelativeLayout>
+
+
+</RelativeLayout>

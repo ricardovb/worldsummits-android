@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources tools:ignore="MissingTranslation" xmlns:tools="http://schemas.android.com/tools">
+    
+    <string name="app_name">WorldSummits</string>
+    <string name="lang_code">pt-PT</string>
+    
+    <string name="title_activity_main">WorldSummits - Menu</string>
+    <string name="activity_play">Iniciar visor</string>
+    <string name="activity_track">Iniciar rota</string>
+    <string name="activity_track_recording">Consultar rota</string>
+    <string name="activity_contact">Contato</string>
+    
+    <string name="setlocation_activity_title">WorldSummits - Estabelecer sua localização</string>
+    <string name="setlocation_activity_desc">O primeiro, estabelecer sua localização:</string>
+    <string name="mylocation_activity_title">WorldSummits - Minha localização</string>
+    
+    <string name="app_cust_panel_view_altitudetxt">Altura : %1$s m, Precisão : %2$s m</string>
+    <string name="app_cust_panel_view_calibratingtxt">Calibrando: </string>
+    <string name="app_cust_panel_view_calibratehelptxt">"Rota o telemóvel sobre seus 3 eixos…"</string>
+    <string name="app_cust_panel_view_versiontxt">Versão %1$s</string>
+    <string name="app_customview_distancetxt">Distância: %1$s km</string>
+    <string name="app_main_msg_starting">Iniciando aplicação</string>
+    <string name="app_main_msg_preparing_view">Preparando a vista</string>
+    <string name="app_main_msg_sensor_error">Opss! Parece que o dispositivo não tem bússola ou acelerômetros com aqueles que controlam o visor.</string>
+    <string name="app_main_msg_cancelling">Cancelando</string>
+    <string name="app_main_msg_gettingaltitude">Consultando altura</string>
+    <string name="app_main_photo_title">WorldSummits: Ver fotografia</string>
+    <string name="app_main_photo_desc">A fotografia foi feita e é acessível a partir da galeria. Deseja ver a fotografia agora?</string>
+    <string name="app_main_location_error">"Não é possível obter a posição, não há sinal suficiente. Apertar 'Repetir' para tentar novamente."</string>
+    <string name="app_main_location_notavaliable">Não disponível</string>
+    <string name="app_main_location_seterror_title">Erro ao indicar sua localização</string>
+    <string name="app_main_location_seterror_lat">Não pudesse estabelecer a latitude. Verifique o valor definido.</string>
+    <string name="app_main_location_seterror_long">Não pudesse estabelecer a longitude. Verifique o valor definido.</string>
+    <string name="app_main_location_seterror_alt">Não pudesse estabelecer a altitude. Verifique o valor definido.</string>
+    <string name="app_main_location_seterror">Não pudesse estabelecer a localização.</string>
+    <string name="app_main_location_set">Estabelecendo localização</string>
+    <string name="app_main_location_get">Obtendo sua localização</string>
+    <string name="app_main_location_distances">Calculando distâncias</string>
+    <string name="app_main_nosummits">Não há cume para mostrar com a distância de visualização selecionada, faz favor indica uma distância de visão maior em Configuração.</string>
+    <string name="app_main_location_summdistances">Calculando: %1$s cumes.</string>
+    <string name="app_main_location_btntryget">Repetir</string>
+    <string name="app_main_location_btnsettings">Abrir Configuração</string>
+    <string name="app_main_close_title">WorldSummits: Fechar</string>
+    <string name="app_main_close_desc">¿Realmente desejas fechar?</string>
+    <string name="app_main_location_disabled">"Não é possível obter a localização, os provedores de localizações estão desativados. Apertar em 'Abrir Configuração' para ativá-los, e tente novamente."</string>
+    <string name="app_main_gps_disabled">"O GPS está desativado. Apertar em 'Abrir Configuração' para ativá-lo, e tentar novamente, senão aperta em 'Continuar' para tentar usar as redes para a sua localização."</string>
+
+    <string name="app_main_check_expansions">Verificando expansões ativas</string>
+    <string name="main_activity_btnselect">Selecionar</string>
+    <string name="main_activity_location_title">Esta é a sua localização:</string>
+    <string name="main_activity_location_lat">Latitude:</string>
+    <string name="main_activity_location_lon">Longitude:</string>
+    <string name="main_activity_location_alt">Altura:</string>
+    <string name="main_activity_get_gps_location">Obter localização com GPS</string>
+    <string name="main_activity_set_manual_location">Definir localização manualmente</string>
+    <string name="main_activity_set_google">Indicar localização com Google Maps</string>
+    <string name="main_activity_set_location_desc">Indica qual e sua localização (por defeito Monte Everest):</string>
+    <string name="main_activity_set_location">Estabelecer localização</string>
+    <string name="app_main_msg_click_on_poi_to_show">Aperta sobre o punto de interesse que queres consultar.</string>
+    <string name="app_main_msg_showing_poi_info">Faz favor, espera enquanto carregar a informação do ponto.</string>
+    <string name="main_activity_adjuststart">Usa as flechas para corrigir a orientação</string>
+    <string name="main_activity_adjustsaved">Orientação corrigida</string>
+    <string name="main_activity_adjustreset">Orientação restaurada</string>
+    <string name="app_main_betterlocationrecived">Obteve-se a localização mais precisa. Recalculando cumes …</string>
+    
+	<string name="menu_search">Procurar cume</string>
+	<string name="menu_suggest_summit">Sugerir ponto de interesse</string>
+	<string name="menu_location">Minha localização</string>
+	<string name="menu_profile">Meu Perfil</string>
+	<string name="menu_routes">Rotas</string>
+	<string name="menu_expansions">Expansões</string>
+	<string name="menu_settings">Configuração</string>
+	<string name="menu_adjust">Configurar orientação</string>
+	<string name="menu_contact_req">Contacto ou sugestões</string>
+	<string name="menu_more">Mais</string>
+	<string name="menu_ascents">Subidas não registradas</string>
+	<string name="menu_fmmservices">Serviços FMM</string>
+		
+    <string name="app_settings">WorldSummits - Configuração</string>
+    <string name="settings_activity_btnsave">Salvar alterações</string>
+    
+    <string name="disclaimer_activity_title">Recomendações de uso</string>
+    <string name="disclaimer_activity_desc">"Para melhorar a experiência com a aplicação é aconselhável verificar e, se é necessário, corrigir os valores modificados pelo GPS (altura e posição). Também deve ajustar manualmente a orientação detectada pelos sensores. Estas correcções e ajustar a distância de visualização são especialmente úteis se estas na montanha e não muito longe das cumes que desejas verificar. Para fazer essas correções usa as opções disponíveis no menú."</string>
+    <string name="disclaimer_activity_cover">"Verifique se a tampa do telemovel não tem componentes magnéticos, em caso afirmativo, deve retirar-la."</string>
+    <string name="disclaimer_activity_checkbox">Mostrar esta recomendação para começar</string>
+    <string name="disclaimer_activity_btncontinue">Continuar</string>
+    
+    <string name="app_expansions">WorldSummits - Expansões</string>
+    <string name="expansions_activity_connection_error">Não é possível conectar com Google Market.</string>
+    <string name="expansions_activity_pleasewait">Por favor espere…</string>
+    <string name="expansions_activity_gettinginfo">Recuperando informação …</string>
+    <string name="expansions_activity_confirmbuy_title">WorldSummits: Activar expansão</string>
+    <string name="expansions_activity_confirmbuy_msg">"¿Activar expansão: '%1$s'?"</string>
+    <string name="expansions_activity_cantbuymsg">Não é possível activar a expansão. Tente mais tarde.</string>
+    <string name="expansions_activity_errortitle">WorldSummits: Erro</string>
+    <string name="expansions_activity_activatecode_title">WorldSummits: Activar expansão</string>
+    <string name="expansions_activity_activatecode_desc">"Indica código de ativação e pressione 'Ok'."</string>
+    <string name="expansions_activity_refuges_name">Refúgios, bivaques e muito mais</string>
+    <string name="expansions_activity_refuges_desc">Mostrar todos os pontos de interesse disponíveis na base de dados de WorldSummits.Net. Refúgios, bivaques, fontes de água, estacionamento, áreas de camping e áreas perigosas em todo o mundo. O banco de dados de pontos de interesse é atualizado com cada versão da aplicação . A ativação continua mesmo reinstala o aplicação .</string>
+    <string name="expansions_activity_noads_name">Sem publicidade</string>
+    <string name="expansions_activity_noads_desc">Ocultar a publicidade WorldSummits. A ativação continua mesmo reinstales a aplicação. </string>
+    <string name="expansions_activity_main_no_items">Não há expansões que mostrar.</string>
+    <string name="expansions_activity_menu_activatecode">Permitir a expansão com um código</string>
+	<string name="update_expansions">Actualizar expansões.</string>
+	<string name="waitforexpansion">A expansão pode tardar um tempo em activar-se. Actualiza as expansões pasado um tempo se não são automaticamente activadas.</string>
+	<string name="expansions_activity_expires">Data de validade: %1$s</string>
+	<string name="expansions_activity_wspro_name">WorldSummits PRO</string>
+    <string name="expansions_activity_wspro_desc">Activa todas as expansões com um click.</string>
+    
+    <string name="app_suggestsummit">Adicionar ponto de interesse</string>
+    <string name="suggest_activity_extrasubject">WorldSummits - Sugestão de nova cume</string>
+	<string name="suggest_activity_extrabody">Nome: %1$s\nTipo: %2$s\nNome do ponto: %3$s\nLatitude: %4$s\nLongitude:  %5$s\nAltitude: %6$s</string>
+	<string name="suggest_activity_intentname">"Envie sugestões:"</string>
+	<string name="suggest_activity_title">Sugerir ponto de interesse</string>
+	<string name="suggest_activity_desc">"Se quiser sugerir um marco apenas tem que preencher o seu nome, tipo de ponto, nome do ponto, posição e altura. Pode usar sua posição atual como definido por padrão, se encontrase no ponto em questão. Obrigado pela sua ajuda."</string>
+	<string name="suggest_activity_lblname">Indica seu nome:</string>
+	<string name="suggest_activity_lbltype">Tipo de ponto de interesse:</string>
+	<string name="suggest_activity_lblsummname">Nome do ponto.</string>
+	<string name="suggest_activity_lbllat">Latitude do ponto:</string>
+	<string name="suggest_activity_lbllong">Longitude do ponto:</string>
+	<string name="suggest_activity_lblalt">Altitude do ponto.</string>
+	<string name="suggest_activity_btnadd">Adicionar</string>
+	<string name="suggest_activity_fillall">Não foi adicionado o ponto. Deve preencher todos os campos.</string>
+	<string name="suggest_activity_lblvisibility">Visibilidade:</string>
+	<string name="suggest_activity_lblvisibilityPriv">Privada (Local)</string>
+	<string name="suggest_activity_lblvisibilityPublic">Pública</string>
+	<string name="publishrouteactivity_rute_info">Informações da rota:</string>
+	<string name="suggest_activity_select_if_available">¿É um desses pontos?</string>
+	<string name="suggest_activity_is_other">"Não, é outra"</string>
+	
+    <string name="app_map">WorldSummits - Mapa</string>
+	<string name="app_map_connectionerror">Não é possível conectar com a Google Maps.</string>
+	<string name="app_map_buttonSaveLocatonExit">Estabelecer localização</string>
+	<string name="app_map_setAltitude">Por favor, indica sua altura:</string>
+	<string name="app_map_buttonMapExit">Voltar</string>
+	<string name="app_map_clickfordetails">Aprete aquí para ver detalhe</string>
+	
+	<string name="app_contact">WorldSummits - Contacto</string>
+	<string name="contact_activity_extrasubject">WorldSummits - Contacto ou sugestão </string>
+	<string name="contact_activity_extrabody">Nome: %1$s\nMenssage: %2$s</string>
+	<string name="contact_activity_intentname">"Enviar pedido ou sugestão:"</string>
+	<string name="contact_activity_title">Contacto ou e sugestões</string>
+	<string name="contact_activity_desc">"Se deseja entrar em contato com o desenvolvedor ou fazer uma sugestão, basta preencher este formulário e pressionar 'Enviar'. Também pode inserir www.facebook.com/CimasDeEspana e deixar um mensagem ou comentário e responderemos o mais rapidamente possível."</string>
+	<string name="contact_activity_lblname">Indica seu nome:</string>
+	<string name="contact_activity_lblsuggestion">Indica a solicitude ou sugestão:</string>
+	<string name="contact_activity_btnsend">Enviar</string>
+	
+	<string name="SettingsActivity_general_category">Configuração geral</string>
+	<string name="SettingsActivity_distanceOfView_Title">Distância de visão</string>
+	<string name="SettingsActivity_distanceOfView_Desc">"Indica a distância máxima que será vista uma cume."</string>
+	<string name="SettingsActivity_maxSummits_Title">Número de cumes</string>
+	<string name="SettingsActivity_maxSummits_Desc">Indica o número máximo de cumes para mostrar.</string>
+	<string name="SettingsActivity_summitDensity_Title">Densidade de cumes</string>
+	<string name="SettingsActivity_summitDensity_Desc">Indica o quantas cumes podem ser agrupadas.</string>
+	<string name="SettingsActivity_timeout_Title">Tempo de espera a posição</string>
+	<string name="SettingsActivity_timeout_Desc">Tempo de espera a posição antes de mostrar o menssage de senal GPS insuficiente.</string>
+	<string name="SettingsActivity_showCompass_Title">Mostrar bússola</string>
+	<string name="SettingsActivity_showCompass_Desc">Mostrar ou ocultar a bússola.</string>
+	<string name="SettingsActivity_textSize_Title">Tamanh do texto</string>
+	<string name="SettingsActivity_textSize_Desc">Indica o tamanho do texto a mostrar</string>
+	<string name="SettingsActivity_coordinateType_category">Formato das coordenadas GPS</string>
+	<string name="SettingsActivity_coordinateType_Title">Usar:</string>
+	<string name="SettingsActivity_coordinateType_summaryOn">Graus, minutos, segundos</string>
+	<string name="SettingsActivity_coordinateType_summaryOff">Valores decimais</string>
+	
+	<string name="app_searchsummit">Buscar cume:</string>
+    <string name="searchpoiactivity_searchsummitdesc">"Indica o nome da cume, se a cume pode verse se mostra como sugestão. Selecciona a cume proposta, apreta 'Listo' e depois 'Seleccionar' para ver onde esta a cume."</string>
+    <string name="searchpoiactivity_searchsummitname">Cume: </string>
+    
+	<string name="back">Voltar</string>
+	
+	<string name="app_downloaded_routes">Selecciona a rota que qqueres consultar</string>
+	<string name="app_no_routes">Não há rotas.</string>
+	<string name="app_route_downloaded">A rota se descarregar correctamente</string>
+	<string name="app_route_download_error">Não foi possível descarregar a rota. Por favor, tente novamente mais tarde.</string>
+	<string name="app_download_routes">Buscar e descarregar rotas</string>
+	<string name="app_import_routes">Importar</string>
+	<string name="app_route_will_be_showed">A rota se mostrará no visor.</string>
+	
+    <string name="routes_activity_confirmdelete_title">WorldSummits: Eliminar rota</string>
+    <string name="routes_activity_confirmdelete_msg">"Apreta 'Se' para eliminar a rota e todas suas fotografía. Rota a eliminar: '%1$s'"</string>
+    
+    <string name="routes_images_activity_confirmdelete_title">WorldSummits: Eliminar fotografía.</string>
+    <string name="routes_images_activity_confirmdelete_msg">"Apreta 'Se' para eliminar ista fotografia."</string>
+    
+    <string name="confirm_ascent_title">¡Parabens!</string>
+    <string name="confirm_ascent_msg">"Estas na cume: %1$s, ¿Queres adicionar este subida a seu perfil?"</string>
+
+    <string name="ascents_title">"Subidas não registradas ainda no perfil, apreta na subida para registrar-lo."</string>
+    <string name="ascents_no_ascents">Não ha subidas por registrar.</string>
+    <string name="ascents_ascent_date">"Data: %1$s"</string>
+    
+    <string name="register_ascensts_title">Registrar subida</string>
+    <string name="register_ascensts_connectionerror">Não há conexão a Internet. A subida se guardará no listado de subidas não registradas.</string>
+    
+    <string name="internet_connectionerror">É necessario disponer de conexão a Internet para fazer ista operação.</string>
+    
+    <string name="app_main_msg_showing_registerascent">Por favor, espera mesmo se cargan as rotas da cume.</string>
+    
+    <string name="gmaps_types">Tipo de mapa</string>
+    <string name="gmaps_select_types">Selecciona o tipo de mapa:</string>
+    <string name="gmaps_types_satellite">Satelite</string>
+    <string name="gmaps_types_normal">Normal</string>
+    <string name="gmaps_types_terrain">Curvas de nível</string>
+    
+    <string name="tracker_distance">Distancia: %1$sKm</string>
+    <string name="tracker_altitude">Altura: %1$sm</string>
+    <string name="tracker_velocity">Velocidade: %1$skm/h</string>
+    <string name="tracker_desnivel_pos">Desnivel pos: %1$sm</string>
+    <string name="tracker_avgvelocity">Vel. media: %1$skm/h</string>
+    <string name="tracker_desnivel_neg">Desnivel neg: %1$sm</string>
+    <string name="tracker_maxvelocity">Vel. max: %1$skm/h</string>
+    <string name="tracker_minaltitude">Min. altura: %1$sm</string>
+    <string name="tracker_maxaltitude">Max. altura: %1$sm</string>
+    <string name="tracker_altitudegain">Ganancia alt: %1$sm/h</string>
+    <string name="tracker_altitudegainavg">Gan. media: %1$sm/h</string>
+    <string name="tracker_altitudegainmax">Gan. max: %1$sm/h</string>
+    <string name="tracker_accuracy">Precição Gps: %1$dm</string>
+    <string name="tracker_latitude">Lat: %1$s</string>
+    <string name="tracker_longitude">Lon: %1$s</string>
+    <string name="tracker_altimetry">Altimetria:</string>
+    <string name="tracker_map">Mapa:</string>
+    <string name="tracker_help">Apreta o vermelho para ecomençar gravar a rota</string>
+    <string name="tracker_startrecording">Començar a grabar</string>
+    <string name="tracker_recording">Grabando rota</string>
+    <string name="tracker_stopped">Guardar rota</string>
+    <string name="tracker_impaccuracy">Melhorando precição Gps, actual: %1$dm</string>
+    <string name="tracker_startdate"> - Iniciode rota.</string>
+    <string name="tracker_enddate"> - Fin de ruta.</string>
+    <string name="tracker_justascended">Estas na cume: </string>
+    <string name="tracker_justarrived">há chegado a : </string>
+    <string name="tracker_details">Detalhes:</string>
+    <string name="tracker_routenotsaved">A rota não foi guardada. Ao menos 2 posições de Gps são requeridas.</string>
+    <string name="tracker_cancelgetlocation">Cancelar obter localização</string>
+    <string name="tracker_phototaken">A fotografía guardo-se correctamente.</string>
+    <string name="tracker_leyendcoverage">Área com cobertura</string>
+    <string name="tracker_continueroute">"¿Desejas continuar a rota: %1$s ?"</string>
+    <string name="tracker_rest">"Descanso:"</string>
+    <string name="tracker_editdescription">Modificar descrição </string>
+    
+    <string name="TrackerSettingsActivity_locationAccuracy_Title">Precisão dde rota</string>
+    <string name="TrackerSettingsActivity_locationAccuracy_Desc">Determina a precisão da rota e consumo de batería requerido.</string>
+    <string name="TrackerSettingsActivity_checkCoverage_Title">Comprovar se há cobertura</string>
+    <string name="TrackerSettingsActivity_checkCoverage_Desc">Comprovar en que pontos da rota há cobertura.</string>
+    <string name="TrackerSettingsActivity_recomendedText_Title">Recomendação:</string>
+    <string name="TrackerSettingsActivity_recomendedText_Desc">Para aumentar a economia de bateria se nverificar a cobertura, recomendamos que durante a rota colocar o telefone no modo Avião.</string>
+    
+    <string name="app_om_tackersettings">Configurar mapas offline</string>
+    <string name="app_om_tackersettings_enabled">"Mapas offline disponíveis"</string>
+    <string name="app_om_tackersettings_enabled_desc">"Define se para desenhar os mapas off-line, aumenta o consumo de bateria."</string>
+    <string name="app_om_tackersettings_source">"Tipo de mapa offline:"</string>
+    <string name="app_om_tackersettings_source_desc">"Establece o tipo o fonte do mapa."</string>
+    <string name="app_om_tackersettings_onfly">"Mapas offline ao vo"</string>
+    <string name="app_om_tackersettings_onfly_desc">"Indica se mapas offline deve ser baixado automaticamente durante o percurso é gravado. (Alto consumo de bateria)"</string>
+    <string name="app_om_title">Mapas offline</string>
+    <string name="app_om_download">Descarregar mapas offline</string>
+    <string name="app_om_dirsize">"Tamanho da pasta mapas offline: %1$s MB"</string>
+    <string name="app_om_clearfolder">Limpar pasta</string>
+    
+    <string name="upload_route_msg">"¿Quere adicionar esta rota no seu perfil?"</string>
+    <string name="app_main_msg_showing_upload_route">Por favor, aguarde o carregamento do formulário para colocar a sua rota.</string>
+    
+    <string name="upload_route_title">Publicar rota</string>
+    <string name="upload_route_connectionerror">Não há nenhuma conexão à Internet. A rota vai ser armazenada na lista de rotas.</string>
+    <string name="upload_route_later">A rota é armazenada na lista de rota e pode ser publicada mais tarde.</string>
+    <string name="tracker_confirmstop">"Parar a gravação e salvar a rota? Tem 5 dias para continuar a gravar a rota a partir desta posição se  não gravar novas rotas."</string>
+    <string name="tracker_pause">"Parar de gravar"</string>
+    
+    <string name="search_routes_msg">"Encontrar rotas por localização o nome"</string>
+    <string name="search_routes_usegps">"Encontrar rotas pertas"</string>
+    <string name="search_routes_searchname">"Buscar por nome"</string>
+    
+    <string name="send_route_by_email">Enviar rota que não pode publicar por email</string>
+    <string name="click_on_route_to_send">Pulsa sobre a rota que queras enviar por email.</string>
+   	<string name="noemailclients">Não tem clientes de email instalados.</string>
+	
+	<string name="routenavigatoractivity_title">Volta de emergência</string>
+	<string name="routenavigatoractivity_selldesc">"Se enquanto está gravando sua rota perde por qualquer condição, pressionar o Volta de Emergencia opção WorldSummits rotas gravador e orientá-lo com um navegador no início do mesmo. Ativar continuar mesmo se reinstala o aplicação. O sensor magnético e bússola são obrigatórios."</string>
+	<string name="routenavigatoractivity_desc">¿Queres que WorldSummits te guie até o inicio da rota?</string>
+	<string name="routenavigatoractivity_end">¡Parabens! Chegaste ao inicio da rota.</string>
+	<string name="routenavigatoractivity_distance">Distancia ao inicio: %1$sKm</string>
+	<string name="routenavigatoractivity_continuewalking">Avança reto</string>
+	<string name="routenavigatoractivity_turnleft">Gira a esquerda</string>
+	<string name="routenavigatoractivity_turnright">Gira a direita</string>
+	<string name="routenavigatoractivity_routestart">Inicio da rota: %1$s</string>
+	<string name="routenavigatoractivity_keeprecording">A rota sigue gravando mesmo que voltas ao inicio.</string>
+	<string name="routenavigatoractivity_sharelocation">"Enviar localização"</string>
+	
+	<string name="wsservice_publishing">Publicando</string>
+	<string name="wsservice_pending">Pendente</string>
+	<string name="wsservice_routes">rotas</string>
+	<string name="wsservice_images">fotos</string>
+	<string name="wsservice_points">pontos</string>
+	<string name="wsservice_connectionerror">Conexão pérdida. Reintentando em %1$d segundos.</string>
+	<string name="wsservice_completed">¡Publicação completada!</string>
+	<string name="publishrouteactivity_fillname">Indica o nome da rota</string>
+	<string name="publishrouteactivity_title">Pública a rota:</string>
+	<string name="publishrouteactivity_photos">Mostrar fotos</string>
+	<string name="publishrouteactivity_restore">Restaurar cambios</string>
+	<string name="publishrouteactivity_routename">Nome da rota:</string>
+	<string name="publishrouteactivity_dificulty">Dificultade:</string>
+	<string name="publishrouteactivity_description">Descripção:</string>
+	<string name="publishrouteactivity_publish">Publicar rota</string>
+	<string name="routes_activity_startpublish">Há rotas pendentes de publicar. ¿Deseja publicar-las?</string>
+	<string name="routes_activity_stoppublish">Cancelar publicaçoes?</string>
+	<string name="routes_activity_share">Compartir rota</string>
+	
+	<string name="new_version_found">A versão de WorldSummits está desactualizada. ¿Deseja actualizar-la agora?</string>
+	
+	<string name="rate_this_app_title">Valorar %1$s</string>
+	<string name="rate_this_app_text">Se te gusta usar %1$s, por favor aguarda um segundo para valorarla. Obrigada pela ajuda.</string>
+	<string name="rate_this_app_later">Recordar mais tarde</string>
+	<string name="rate_this_app_no">Não, obrigado</string>
+	
+    <string name="app_main_sharephoto_title">WorldSummits: Compartir foto</string>
+    <string name="app_main_sharephoto_desc">¿Deseja compartir a foto?</string>
+	<string name="share">Compartir foto</string>
+	
+	<string name="calibrate_title">"Calibrar sensores"</string>
+	<string name="calibrate_msg">"Para melhorar a precisão do visor é aconselhável para calibrar a orientação. ¿Calibrar agora?"</string>
+	
+	<string name="app_routes_to_import">"Apreta sobre no arquivo a ser importado"</string>
+	<string name="app_no_gpx_files">"Nenhum contéudo encontrado Gpx/Plt/Kml/Trk na pasta WorldSummits na cartão SD"</string>
+	<string name="app_route_imported">"A rota foi importada corretamente"</string>
+	<string name="app_route_not_imported">"Não conseguio-se importar a rota"</string>
+	<string name="app_loadmilisdialog_title">"Importar: %1$s"</string>
+	<string name="app_loadmilisdialog_text">"¿Importar marcas de tempo dos pontos? Isto permite establecer a rota como realizada no perfil automáticamente uma vez publicada. No caso contrario a rota não ficara como feita mas pode recibir pontos de colaboração tras a publicação."</string>
+	<string name="app_loadmilisdialog_milis">"Importar marcas de tempo"</string>
+	<string name="app_loadmilisdialog_skip">"Saltar paso"</string>
+	
+	<string name="poilistactivity_title">"Pontos de interesse na vista"</string>
+	<string name="app_main_plane_mode">"O modo avião está ativado, desativado para uma melhor experiência."</string>
+	<string name="notifications_pending">"Tem %1$d notificações pendentes. Quer vê-las agora?"</string>
+	
+	<string name="view_suggestion_msg">"Sujeta o telemovel como se quisesse tirar uma foto para ver a cume."</string>
+	
+	<string name="app_connectionerror">"Conexão perdida. A tentar novamente …"</string>
+	
+	<string name="upload_content_dialog_message">"Seleccionar imagem:"</string>
+	<string name="upload_content_dialog_camera">"Tirar foto"</string>
+	<string name="upload_content_dialog_gallery">"Desde a pasta de fotografia"</string>
+	
+	<string name="search_activity_title">Buscar</string>
+	<string name="app_reload">Recargar</string>
+	
+	<string name="sharelocation_title">"Menssage de alerta:"</string>
+	<string name="sharelocation_msg">"[SOS, EMERGÊNCIA, HELP]\nLIGAR AO 112 / PLEASE CALL 112\nIta e minha localiçacão: / This is my location:\nAccidentados/Cassualties : 1"</string>
+	<string name="sharelocation_emergencybtn">"Enviar localiçacão com Menssage de Alerta"</string>
+	<string name="sharelocation_export">"Exportar e enviar minha localiçacão"</string>
+	<string name="sharelocation_import">"Importar localiçacão recibida como POI"</string>
+	<string name="sharelocation_import_btn">"Importar como POI"</string>
+    <string name="buy_three_months">3 Meses</string>
+    <string name="buy_annual">1 Ano</string>
+    <string name="activated">Ativado</string>
+    <string name="buy_forever">Sempre</string>
+    <string name="activate">Ativar</string>
+    <string name="included_expansions">Expansões incluídas</string>
+    <string name="wspro_buy_for">Ative por</string>
+    <string name="app_some_permissions_has_been_denied">Você negou algumas permissões. Algumas funcionalidades podem não funcionar corretamente se você não permitir essas permissões. Clique em \"Configurações\" para resolvê-lo.</string>
+    <string name="app_open_settings">Configurações</string>
+    <string name="app_ignore">Ignorar</string>
+    <string name="app_om_tackersettings_quality">Qualidade de mapas off-line:</string>
+    <string name="app_om_tackersettings_quality_desc">Define a qualidade dos mapas off-line, melhor qualidade requer mais armazenamento, mas tem melhor resolução</string>
+
+</resources>

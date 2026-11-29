@@ -1,0 +1,245 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="worldsummits.ramLabs.namespace"
+    android:installLocation="preferExternal"
+    android:versionCode="41"
+    android:versionName="3.9.5">
+
+    <supports-screens
+        android:largeScreens="true"
+        android:normalScreens="true"
+        android:smallScreens="true" />
+    <supports-screens />
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.BILLING" />
+    <uses-permission android:name="com.android.vending.BILLING" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+
+    <permission
+        android:name="worldsummits.ramLabs.namespace.permission.MAPS_RECEIVE"
+        android:protectionLevel="signature" />
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+
+    <uses-feature
+        android:glEsVersion="0x00020000"
+        android:required="true" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:required="false" />
+    <uses-feature android:name="android.hardware.location" />
+    <uses-feature
+        android:name="android.hardware.location.gps"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.location.network"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.sensor.accelerometer"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.sensor.compass"
+        android:required="false" />
+
+    <application
+        android:name="worldsummits.ramLabs.namespace.WSApplication"
+        android:icon="@drawable/icon"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:allowBackup="false"
+        android:usesCleartextTraffic="true">
+
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+
+        <activity
+            android:name=".MainActivity"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".GoSummitActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation"
+            android:label="@string/app_name"
+            android:screenOrientation="landscape"
+            android:theme="@style/AppTheme.Fullscreen"/>
+
+        <activity
+            android:name="com.google.android.gms.ads.AdActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" />
+
+        <activity
+            android:name=".SetLocationActivity"
+            android:label="@string/setlocation_activity_title"
+            android:screenOrientation="portrait"/>
+
+        <activity
+            android:name=".SetLocationGPSActivity"
+            android:label="@string/main_activity_get_gps_location"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".SetLocationManualActivity"
+            android:label="@string/main_activity_set_manual_location"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".SettingsActivity"
+            android:label="@string/app_settings"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".TrackerSettingsActivity"
+            android:label="@string/app_settings"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".TrackeOMSettingsActivity"
+            android:label="@string/app_om_tackersettings"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".DisclaimerActivity"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".SuggestPoiActivity"
+            android:label="@string/app_suggestsummit"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name=".MyLocationActivity"
+            android:label="@string/mylocation_activity_title"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".ContactActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:label="@string/app_contact"
+            android:theme="@style/AppTheme.Fullscreen" />
+        <activity
+            android:name=".ShowUrlActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:label="@string/search_activity_title"
+            android:theme="@style/AppTheme.Fullscreen"/>
+        <activity
+            android:name=".LoginActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:label="@string/app_name"
+            android:theme="@style/AppTheme.Fullscreen"/>
+        <activity
+            android:name=".ProfileActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:label="@string/menu_profile"
+            android:theme="@style/AppTheme.Fullscreen"/>
+        <activity
+            android:name=".PointInfoActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:label="@string/app_name"
+            android:theme="@style/AppTheme.Fullscreen" />
+        <activity
+            android:name=".SearchRoutesActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:label="@string/menu_routes"
+            android:theme="@style/AppTheme.Fullscreen"/>
+        <activity
+            android:name=".RegisterAscentActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:label="@string/menu_ascents"
+            android:theme="@style/AppTheme.Fullscreen" />
+
+        <activity
+            android:name=".FmmServicesActivity"
+            android:label="@string/menu_fmmservices"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.Fullscreen" />
+
+        <activity
+            android:name=".RoutesActivity"
+            android:label="@string/menu_routes"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".RoutesImporterActivity"
+            android:label="@string/menu_routes"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".AscentsActivity"
+            android:label="@string/app_name"
+            android:launchMode="singleInstance"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".TrackerActivity"
+            android:label="@string/app_name"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".PublishRouteActivity"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".RouteViewerActivity"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".RouteImagesActivity"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".RouteNavigatorActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation"
+            android:label="@string/app_name"
+            android:screenOrientation="landscape"
+            android:theme="@style/AppTheme.Fullscreen" />
+
+        <activity
+            android:name=".MapsActivity"
+            android:configChanges="orientation|keyboardHidden"
+            android:label="@string/app_map"
+            android:screenOrientation="portrait"/>
+
+        <activity
+            android:name=".mvp.views.activities.PurchaseWsProActivity"
+            android:label="@string/app_expansions"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.Fullscreen" />
+
+        <activity
+            android:name=".PoiListActivity"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ShareLocationActivity"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+
+        <service
+            android:name=".services.gps_service.GpsService"
+            android:enabled="true" />
+        <service
+            android:name=".services.ws_service.WSService"
+            android:enabled="true" />
+
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+
+        <meta-data
+            android:name="com.google.android.maps.v2.API_KEY"
+            android:value="YOUR_GOOGLE_MAPS_API_KEY" />
+    </application>
+
+</manifest>

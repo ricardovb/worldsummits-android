@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources tools:ignore="MissingTranslation" xmlns:tools="http://schemas.android.com/tools">
+
+    <string-array name="timeout">
+        <item name="30">30 Segundos</item>
+        <item name="45">45 Segundos</item>
+        <item name="60">1 Minuto</item>
+        <item name="90">90 Segundos</item>
+        <item name="120">2 Minutos</item>
+        <item name="180">3 Minutos</item>
+    </string-array>
+    
+    <string-array name="point_type_arrays">
+        <item>Cume</item>
+        <item>Refúgio coberto</item>
+        <item>Refúgio</item>
+        <item>Bivaque coberto</item>
+        <item>Bivaque</item>
+        <item>Fonte de água</item>
+        <item>Estacionamento</item>
+        <item>Área de acampamento</item>
+        <item>Área de risco</item>
+		<item>Passagem de montanha</item>
+        <item>Mirante</item>
+        <item>Ponte</item>
+        <item>Encruzilhada</item>
+        <item>Informações</item>
+    </string-array>
+    
+    <string-array name="route_dificulties_arrays">
+        <item>(F) Fácil</item>
+        <item>(F+) Fácil +</item>
+        <item>(PD) Pouco difícil</item>
+        <item>(PD+) Pouco difícil +</item>
+        <item>(AD) Algo difícil</item>
+        <item>(AD+) Algo difícil +</item>
+        <item>(D) Difícil</item>
+        <item>(D +) Difícil +</item>
+        <item>(MD) Muito difícil</item>
+        <item>(MD +) Muito difícil +</item>
+        <item>(ED) Extremadamente difícil</item>
+        <item>(ED +) Extremadamente difícil +</item>
+        <item>(ABO) Abominável</item>
+        <item>(ABO +) Abominável +</item>
+    </string-array>
+    
+    <string-array name="route_dificulties_arrays_desc">
+        <item>Inclinação (de rocha, neve e/ou gelo) com desníveles moderados, sempre inferiores ao 45%, que ascenderam em progresso (em neve a vezes com bastão). Trepadas fáciles até IIº grau. Algumos tramos em geleira com fissuras. Montanhistas experimentados podem escalar sem corda.</item>
+        <item>Inclinação (de rocha, neve e/ou gelo) com desníveles moderados, sempre inferiores ao 45%, que ascenderam em progresso (em neve a vezes com bastão). Trepadas fáciles até IIº grau. Algumos tramos em geleira com fissuras. Montanhistas experimentados podem escalar sem corda.</item>
+        <item>Inclinação (de rocha, neve e/ou gelo) com desníveles fortes superiores sempre ao 45%, mas podem subir a pé. Arestas e cristas reduzida e aéreas. Trepadas de certa dificultade, até IIIº grau. Geleiras rachas. A utilidade da corda pode ser necessaria em mais de uma ocasião.</item>
+        <item>Inclinação (de rocha, neve e/ou gelo) com desníveles fortes superiores sempre ao 45%, mas podem subir a pé.Arestas e cristas reduzida e aéreas. Trepadas de certa dificultade, até IIIº grau. Geleiras rachas. A utilidade da corda pode ser necessaria em mais de uma ocasião.</item>
+        <item>Gran inclinação (de rocha, neve e/ou gelo) com desníveles fortes superiores sempre ao 50%, mas podem subir a pé. Arestas e cristas reduzida e aéreas. Escaladas de dificultade moderada ainda em terreno vertical, graus IIIº e IVº. Geleiras muito rachas e complicadas. Uso obligatório de corda. Apenas para montanhistas experimentados.</item>
+        <item>Gran inclinação (de rocha, neve e/ou gelo) com desníveles fortes superiores sempre ao 50%, mas podem subir a pé. Arestas e cristas reduzida e aéreas. Escaladas de dificultade moderada ainda em terreno vertical, graus IIIº e IVº. Geleiras muito rachas e complicadas. Uso obligatório de corda. Apenas para montanhistas experimentados.</item>
+        <item>Escalada constante, em rocha (freqüentes IVº), gelo ou neve.</item>
+        <item>Escalada constante, em rocha (freqüentes IVº o IV+º), gelo ou neve.</item>
+        <item>Subidas e escaladas técnicas complicadas em qualquer tipo de terreno, podes alcanzar até o Vº grau de escalada clássica. Longitude considerável. Inclinação de graduação límite. Exposição muito elevada. Exige muita técnica. Em lugares remotos.</item>
+        <item>Subidas e escaladas técnicas complicadas em qualquer tipo de terreno, podes alcanzar até o Vº grau de escalada clássica. Longitude considerável. Inclinação de graduação límite. Exposição muito elevada. Exige muita técnica. Em lugares remotos.</item>
+
+        <item>Dificultade extrema com gran exposição, a longo prazo, em locais remotos.</item>
+        <item>Dificultade extrema com gran exposição, a longo prazo, em locais remotos.</item>
+        <item>Extremamente difícil e perigosa.</item>
+        <item>Extremamente difícil e perigosa.</item>
+    </string-array>
+    
+   	<string-array name="locationAccuracy">
+        <item name="1">Muito preciso, alto consumo de batería</item>
+        <item name="2">Precisão normal, consumo normal da bateria</item>
+        <item name="3">Precisão baixa, baixo consumo de bateria</item>
+    </string-array>
+
+    <string-array name="offlineMapsQuality">
+        <item name="LOW">Baixa qualidade</item>
+        <item name="MEDIUM">Qualidade média</item>
+        <item name="HIGH">Alta qualidade</item>
+    </string-array>
+
+</resources>

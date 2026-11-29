@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:orientation="vertical"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+    android:background="@drawable/empty480x800">
+    
+    <LinearLayout
+	        android:id="@+id/linearLayoutSetLocation"
+	        android:layout_width="fill_parent"
+	        android:layout_height="wrap_content"
+	        android:orientation="vertical"
+	        android:paddingRight="20dp"
+	        android:paddingLeft="20dp">
+
+				<TextView
+				    android:id="@+id/textViewMsg"
+				    android:layout_width="wrap_content"
+				    android:layout_height="wrap_content"
+				    android:layout_gravity="center_vertical|center_horizontal"
+				    android:layout_marginTop="@dimen/text_setlocgps_margin_top"
+				    android:text="@string/app_main_location_btntryget"
+				    android:textAppearance="?android:attr/textAppearanceMedium"
+				    android:textColor="@color/white" />
+
+				<ImageView
+				    android:id="@+id/blankImageView"
+				    android:layout_width="wrap_content"
+				    android:layout_height="wrap_content"
+				    android:layout_gravity="center_vertical|center_horizontal"
+				    android:src="@drawable/getting_position_00" />
+
+	</LinearLayout>  
+	   	
+   	<LinearLayout
+        android:id="@+id/linearLayoutAd"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:orientation="vertical"
+        android:gravity="right|bottom" >
+    </LinearLayout>    
+    
+</FrameLayout>

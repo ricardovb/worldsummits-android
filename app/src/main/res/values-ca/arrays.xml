@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources tools:ignore="MissingTranslation" xmlns:tools="http://schemas.android.com/tools">
+    
+    <string-array name="timeout">
+        <item name="30">30 Segons</item>
+        <item name="45">45 Segons</item>
+        <item name="60">1 Minuts</item>
+        <item name="90">90 Segons</item>
+        <item name="120">2 Minuts</item>
+        <item name="180">3 Minuts</item>
+    </string-array>
+
+    <string-array name="point_type_arrays">
+        <item>Cim</item>
+        <item>Refugi Cura</item>
+        <item>Refugi</item>
+        <item>Bivac cobert</item>
+        <item>Bivac</item>
+        <item>"Font d'aigua"</item>
+        <item>Aparcament</item>
+        <item>"Zona d'acampada"</item>
+        <item>Zona de risc</item>
+		<item>Coll</item>
+        <item>Mirador</item>
+        <item>Pont</item>
+        <item>Encreuament de camins</item>
+        <item>Informació</item>
+    </string-array>
+
+    <string-array name="route_dificulties_arrays">
+        <item>(F) Fácil</item>
+        <item>(F+) Fácil +</item>
+        <item>(PD) Poc difícil</item>
+        <item>(PD+) Poco difícil +</item>
+        <item>(AD) Algo difícil</item>
+        <item>(AD+) Algo difícil +</item>
+        <item>(D) Difícil</item>
+        <item>(D +) Difícil +</item>
+        <item>(MD) Molt difícil</item>
+        <item>(MD +) Molt difícil +</item>
+        <item>(ED) Extremadament difícil</item>
+        <item>(ED +) Extremadament difícil +</item>
+        <item>(ABO) Abominable</item>
+        <item>(ABO +) Abominable +</item>
+    </string-array>
+    
+    <string-array name="route_dificulties_arrays_desc">
+        <item>Pendents (de roca, neu i / o gel) amb desnivells moderats, sempre inferiors al 45%, que ascendeixen progressant (en neu de vegades amb piolet). Grimpades fàcils fins IIº grau. Alguns trams en glacera amb esquerdes. Muntanyencs experimentats poden ascendir sense corda.</item>
+        <item>Pendents (de roca, neu i / o gel) amb desnivells moderats, sempre inferiors al 45%, que ascendeixen progressant (en neu de vegades amb piolet). Grimpades fàcils fins IIº grau. Alguns trams en glacera amb esquerdes. Muntanyencs experimentats poden ascendir sense corda.</item>
+        <item>"Pendents (de roca, neu i / o gel) amb desnivells forts superiors sempre al 45%, encara que es pugen caminant. Arestes i crestes estretes i aèries. Grimpades de certa dificultat, fins IIIº grau. Glaceres esquerdats. L'ús de la corda pot ser necessari en més d'una ocasió."</item>
+        <item>"Pendents (de roca, neu i / o gel) amb desnivells forts superiors sempre al 45%, encara que es pugen caminant. Arestes i crestes estretes i aèries. Grimpades de certa dificultat, fins IIIº grau. Glaceres esquerdats. L'ús de la corda pot ser necessari en més d'una ocasió."</item>
+        <item>Llargues pendents (de roca, neu i / o gel) amb desnivells forts superiors sempre al 50%, encara que es puguin pujar caminant. Arestes i crestes estretes i aèries. Escalades de dificultat moderada fins i tot en terreny vertical, graus IIIº i IVº. Glaceres molt esquerdats i complicats. Ús obligatori de corda. Només per muntanyencs experimentats.</item>
+        <item>Llargues pendents (de roca, neu i / o gel) amb desnivells forts superiors sempre al 50%, encara que es puguin pujar caminant. Arestes i crestes estretes i aèries. Escalades de dificultat moderada fins i tot en terreny vertical, graus IIIº i IVº. Glaceres molt esquerdats i complicats. Ús obligatori de corda. Només per muntanyencs experimentats.</item>
+        <item>Escalada mantinguda, tant en roca (freqüents IVº), gel o neu.</item>
+        <item>Escalada mantinguda, tant en roca (freqüents IVº), gel o neu.</item>
+        <item>"Ascensions i escalades tècniques complicades en qualsevol tipus de terreny, podent arribar fins al Vè grau d'escalada clàssica. Longitud considerable. Pendents de graduació límit. Exposició molt alta. Requerida molta tècnica. En llocs remots."</item>
+        <item>"Ascensions i escalades tècniques complicades en qualsevol tipus de terreny, podent arribar fins al Vè grau d'escalada clàssica. Longitud considerable. Pendents de graduació límit. Exposició molt alta. Requerida molta tècnica. En llocs remots."</item>
+        <item>Dificultat extrema amb enorme exposició, de llarga durada, en llocs remots.</item>
+        <item>Dificultat extrema amb enorme exposició, de llarga durada, en llocs remots.</item>
+        <item>Extremadament difícil i perillosa.</item>
+        <item>Extremadament difícil i perillosa.</item>
+    </string-array>
+    
+   	<string-array name="locationAccuracy">
+        <item name="1">Molt precís, alt consum de bateria</item>
+        <item name="2">Precisió normal, consum normal de bateria</item>
+        <item name="3">Precisió baixa, consum baix de bateria</item>
+    </string-array>
+
+    <string-array name="offlineMapsQuality">
+        <item name="LOW">Qualitat baixa</item>
+        <item name="MEDIUM">Qualitat mitjana</item>
+        <item name="HIGH">Qualitat alta</item>
+    </string-array>
+</resources>

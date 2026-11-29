@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:orientation="vertical"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+    android:background="@drawable/empty480x800"
+    android:id="@+id/RouteViewerRootView">
+    
+    <LinearLayout
+        android:id="@+id/linearLayoutAd"
+		android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="vertical"
+        android:gravity="right|bottom" >
+   	</LinearLayout>    
+    
+    <LinearLayout
+	        android:id="@+id/linearLayoutReady"
+		   	android:layout_above="@+id/linearLayoutAd"
+		    android:layout_width="fill_parent"
+		   	android:layout_height="fill_parent"
+	        android:orientation="vertical">
+
+	       	<ScrollView
+	       	    android:id="@+id/linearLayoutScroll"
+	       	    android:layout_width="fill_parent"
+	       	    android:layout_height="fill_parent"
+	       	    android:layout_margin="10dp" >
+		        
+       	        <LinearLayout
+			        android:id="@+id/linearLayoutInnerScroll"
+			        android:layout_width="fill_parent"
+			        android:layout_height="wrap_content"
+			        android:orientation="vertical">
+   				    
+   				    <RelativeLayout android:id="@+id/RelativeLayout02b" 
+					    android:layout_width="fill_parent" 
+					    android:layout_height="wrap_content">
+					
+				   		<TextView
+				   		    android:id="@+id/textName"
+				   		    android:layout_width="wrap_content"
+				   		    android:layout_height="wrap_content"
+				   		    android:textAppearance="?android:attr/textAppearanceLarge" 
+				   		    android:layout_centerInParent="true"
+				   		    android:textColor="@color/white"/>
+					
+					</RelativeLayout>
+       	            
+   				    <RelativeLayout android:id="@+id/RelativeLayout02" 
+					    android:layout_width="fill_parent" 
+					    android:layout_height="wrap_content">
+					
+				   		<TextView
+				   		    android:id="@+id/textChrono"
+				   		    android:layout_width="wrap_content"
+				   		    android:layout_height="wrap_content"
+				   		    android:text="00:00:00:000"
+				   		    android:textAppearance="?android:attr/textAppearanceLarge" 
+				   		    android:layout_centerInParent="true"
+				   		    android:textColor="@color/white"/>
+					
+					</RelativeLayout>
+					
+   				    <LinearLayout
+				        android:id="@+id/linearLayout23"
+				        android:layout_width="fill_parent"
+				        android:layout_height="wrap_content"
+				        android:orientation="horizontal"
+						android:baselineAligned="false">
+				   		
+	   				    <LinearLayout
+					        android:id="@+id/linearLayoutLeft"
+							android:layout_width="0dp"
+					        android:layout_weight="1"
+					        android:layout_height="wrap_content"
+					        android:layout_gravity="left"
+					        android:orientation="vertical" >
+				   		
+   				        	<TextView
+					   		    android:id="@+id/textDistance"
+					   		    android:layout_width="wrap_content"
+					   		    android:layout_height="wrap_content"
+					   		    android:text="Distancia: 0km" 
+					   		    android:textColor="#dddddd"/>
+   				        	
+  					   		<TextView
+					   		    android:id="@+id/textMinAltitude"
+					   		    android:layout_width="wrap_content"
+					   		    android:layout_height="wrap_content"
+					   		    android:text="Min. Altura: 0m"
+					   		    android:textColor="#dddddd" />
+			   		        <TextView
+					   		    android:id="@+id/textMaxAltitude"
+					   		    android:layout_width="wrap_content"
+					   		    android:layout_height="wrap_content"
+					   		    android:text="Max. Altura: 0m" 
+					   		    android:textColor="#dddddd"/>
+					   		<TextView
+					   		    android:id="@+id/textDesnivelPos"
+					   		    android:layout_width="wrap_content"
+					   		    android:layout_height="wrap_content"
+					   		    android:text="Desnivel pos: 0m" 
+					   		    android:textColor="#dddddd"/>
+			   		        <TextView
+					   		    android:id="@+id/textDesnivelNeg"
+					   		    android:layout_width="wrap_content"
+					   		    android:layout_height="wrap_content"
+					   		    android:text="Desnivel neg: 0m" 
+					   		    android:textColor="#dddddd"/>		   		        			   		        			   		        		        
+   				        </LinearLayout>
+   				        
+	   				    <LinearLayout
+					        android:id="@+id/linearLayoutRight"
+							android:layout_width="0dp"
+					        android:layout_weight="1"
+					        android:layout_height="wrap_content"
+					        android:layout_gravity="right"
+					        android:orientation="vertical" >
+
+			   		        <TextView
+					   		    android:id="@+id/textAvgVelocity"
+					   		    android:layout_width="wrap_content"
+					   		    android:layout_height="wrap_content"
+					   		    android:text="Vel. Media: 0.0m/s" 
+					   		    android:layout_gravity="right"
+					   		    android:textColor="#dddddd"/>
+			   		        	
+			   		        <TextView
+					   		    android:id="@+id/textMaxVelocity"
+					   		    android:layout_width="wrap_content"
+					   		    android:layout_height="wrap_content"
+					   		    android:text="Vel. Max.: 0.0m/s" 
+					   		    android:layout_gravity="right"
+					   		    android:textColor="#dddddd"/>
+
+			   		        <TextView
+					   		    android:id="@+id/textAvgAltitudeGain"
+					   		    android:layout_width="wrap_content"
+					   		    android:layout_height="wrap_content"
+					   		    android:text="Gan. media: 0m/h" 
+					   		    android:layout_gravity="right"
+					   		    android:textColor="#dddddd"/>
+					   					   		        
+			   		        <TextView
+					   		    android:id="@+id/textMaxAltitudeGain"
+					   		    android:layout_width="wrap_content"
+					   		    android:layout_height="wrap_content"
+					   		    android:text="Gan. Max.: 0m/h" 
+					   		    android:layout_gravity="right"
+					   		    android:textColor="#dddddd"/>
+		   		        </LinearLayout>
+			   		</LinearLayout>
+			   		
+   				   <TextView
+			   		    android:id="@+id/textView6"
+			   		    android:layout_width="wrap_content"
+			   		    android:layout_height="wrap_content"
+			   		    android:text="@string/tracker_details" 
+			   		    android:layout_marginTop="10dip"
+			   		    android:textColor="#eeeeee"/>
+		   					   			
+					<TextView
+					    android:id="@+id/text_ascents"
+					    android:layout_width="fill_parent"
+					    android:layout_height="fill_parent"
+					    android:textColor="#dddddd"
+					    android:text=""/>
+			   		
+		   			<TextView
+			   		    android:id="@+id/textView5"
+			   		    android:layout_width="wrap_content"
+			   		    android:layout_height="wrap_content"
+			   		    android:text="@string/tracker_altimetry"
+			   		    android:layout_marginTop="10dip"
+			   		    android:textColor="#eeeeee"/>
+
+					<LinearLayout
+						android:id="@+id/linearLayoutAltPlot"
+						android:layout_width="match_parent"
+						android:layout_height="120dp"
+						android:orientation="vertical">
+					</LinearLayout>
+		   			
+		   			<TextView
+			   		    android:id="@+id/textView16"
+			   		    android:layout_width="wrap_content"
+			   		    android:layout_height="wrap_content"
+			   		    android:text="@string/tracker_map" 
+			   		    android:layout_marginTop="10dip"
+			   		    android:textColor="#eeeeee"/>
+		   				
+	  		        <LinearLayout
+	  		            android:layout_width="fill_parent"
+	  		            android:layout_height="wrap_content"
+	  		            android:layout_marginTop="-15dp"
+	  		            android:gravity="right"
+	  		            android:orientation="horizontal" >
+
+			   			<Button
+			   			    android:id="@+id/buttonOfflineMaps"
+			   			    android:layout_width="wrap_content"
+			   			    android:layout_height="wrap_content"
+							style="@style/DefaultButton"
+			   			    android:text="@string/app_om_title" />
+
+		   			</LinearLayout>
+
+					<LinearLayout
+						android:id="@+id/linearLayoutMap"
+						android:layout_width="fill_parent"
+						android:layout_height="350dp"
+						android:orientation="vertical" >
+					</LinearLayout>
+
+       	            <RelativeLayout
+				        android:id="@+id/RelativeLayout01d"
+				        android:layout_width="fill_parent"
+				        android:layout_height="wrap_content">
+				        
+		  		        <LinearLayout
+				            android:layout_width="fill_parent"
+				            android:layout_height="wrap_content"
+				            android:orientation="horizontal"
+							android:baselineAligned="false">
+				            
+					        <LinearLayout
+					            android:layout_width="wrap_content"
+					            android:layout_height="wrap_content"
+					            android:layout_weight="1"
+					            android:orientation="vertical" >
+					            
+			          		        <ImageButton
+							            android:id="@+id/photoButton"
+							            android:layout_width="wrap_content"
+							            android:layout_height="wrap_content"
+							            android:layout_gravity="center"
+							            />
+			          		        
+				            </LinearLayout>
+			
+			   		        <LinearLayout
+					            android:layout_width="wrap_content"
+					            android:layout_height="wrap_content"
+					            android:layout_weight="1"
+					            android:orientation="vertical" >		        
+				  		        <ImageButton
+						            android:id="@+id/mapButton"
+						            android:layout_width="wrap_content"
+						            android:layout_height="wrap_content"
+						            android:layout_gravity="center"
+						            />
+				  		        
+			  		        </LinearLayout>
+			  		        
+			  		        <LinearLayout
+					            android:layout_width="wrap_content"
+					            android:layout_height="wrap_content"
+					            android:layout_weight="1"
+					            android:orientation="vertical" >	
+							        <ImageButton
+							            android:id="@+id/publishButton"
+							            android:layout_width="wrap_content"
+							            android:layout_height="wrap_content"
+							            android:layout_gravity="center"
+							            />
+					         </LinearLayout>
+					         
+   			  		        <LinearLayout
+					            android:layout_width="wrap_content"
+					            android:layout_height="wrap_content"
+					            android:layout_weight="1"
+					            android:orientation="vertical" >	
+							        <ImageButton
+							            android:id="@+id/deleteButton"
+							            android:layout_width="wrap_content"
+							            android:layout_height="wrap_content"
+							            android:layout_gravity="center"
+							            />
+					         </LinearLayout>
+					         
+		  		         </LinearLayout> 		        
+					</RelativeLayout>
+       	            
+	   			</LinearLayout>  
+			</ScrollView> 
+			
+	</LinearLayout>  
+    
+</RelativeLayout>

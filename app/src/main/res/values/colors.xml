@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="primary">#1976d2</color>
+    <color name="primary_end">#01579b</color>
+    <color name="primary_dark">#0d47a1</color>
+    <color name="secondary">#2794C7</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="white_alpha35">#55FFFFFF</color>
+    <color name="white_alpha55">#88FFFFFF</color>
+    <color name="white_alpha05">#10FFFFFF</color>
+    <color name="lightblue">#4A90E2</color>
+    <color name="lightblue_alpha75">#AA4A90E2</color>
+    <color name="lightblue_alpha35">#554A90E2</color>
+    <color name="lightblue_alpha60">#804A90E2</color>
+    <color name="yellow">#ECF416</color>
+    <color name="yellow_alpha35">#55ECF416</color>
+    <color name="orange">#EFB516</color>
+    <color name="orange_alpha35">#55EFB516</color>
+    <color name="green">#81DD1C</color>
+    <color name="red">#dd2c00</color>
+    <color name="red_alpha35">#5597260a</color>
+    <color name="red_alphaFMM">#bf302c</color>
+    <color name="darkblue_alpha85">#CB0D47A1</color>
+    <color name="dark_alpha55">#88000000</color>
+    <color name="dark_alpha25">#25000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources tools:ignore="MissingTranslation" xmlns:tools="http://schemas.android.com/tools">
+
+    <string-array name="timeout">
+        <item name="30">30 Secondes</item>
+        <item name="45">45 Secondes</item>
+        <item name="60">1 Minute</item>
+        <item name="90">90 Secondes</item>
+        <item name="120">2 Minute</item>
+        <item name="180">3 Minute</item>
+    </string-array>
+
+    <string-array name="point_type_arrays">
+        <item>Sommet</item>
+        <item>Refugio de garde</item>
+        <item>Refuge</item>
+        <item>Bivac couverte</item>
+        <item>Bivac</item>
+        <item>"Fontaine d'eau"</item>
+        <item>Parking</item>
+        <item>Terrain de camping</item>
+        <item>Secteur de risque</item>
+        <item>Col, Breche</item>
+        <item>Belvédère</item>
+        <item>Pont</item>
+        <item>Traversée</item>
+        <item>Information</item>
+    </string-array>
+    
+    <string-array name="route_dificulties_arrays">
+        <item>(F) Facile</item>
+        <item>(F+) Facile +</item>
+        <item>(PD) Peu Difficile</item>
+        <item>(PD+) Peu Difficile +</item>
+        <item>(AD) Assez Difficile</item>
+        <item>(AD+) Assez Difficile +</item>
+        <item>(D) Dificile</item>
+        <item>(D +) Dificile +</item>
+        <item>(MD) Très Difficile</item>
+        <item>(MD +) Très Difficile +</item>
+        <item>(ED) Extrêmement Difficile</item>
+        <item>(ED +) Extrêmement Difficile +</item>
+        <item>(ABO) Abominablement difficille</item>
+        <item>(ABO +) Abominablement difficille +</item>
+    </string-array>
+    
+    <string-array name="route_dificulties_arrays_desc">
+        <item>"Boucles d'oreilles (roche, de neige et / ou glace) avec des pentes modérées, toujours inférieures à 45%, qui se élevaient des progrès (dans la neige parfois à la hache de glace). IIº grimpe facile de grade. Certaines sections dans les fissures des glaciers. Alpinistes expérimentés peuvent grimper sans corde."</item>
+        <item>"Boucles d'oreilles (roche, de neige et / ou glace) avec des pentes modérées, toujours inférieures à 45%, qui se élevaient des progrès (dans la neige parfois à la hache de glace). IIº grimpe facile de grade. Certaines sections dans les fissures des glaciers. Alpinistes expérimentés peuvent grimper sans corde."</item>
+        <item>"Boucles d'oreilles (roche, de neige et / ou glace) avec des pentes abruptes toujours supérieure à 45%, bien montée à pied. Arêtes et crêtes étroites et de l'air. Montées de quelques difficultés, à IIIº grade. Glaciers fissurés. Utilisation de la corde peut être nécessaire en plus d'une reprise."</item>
+        <item>"Boucles d'oreilles (roche, de neige et / ou glace) avec des pentes abruptes toujours supérieure à 45%, bien montée à pied. Arêtes et crêtes étroites et de l'air. Montées de quelques difficultés, à IIIº grade. Glaciers fissurés. Utilisation de la corde peut être nécessaire en plus d'une reprise."</item>
+        <item>"Boucles d'oreilles longues (rocher, neige et / ou de glace) avec des pentes abruptes toujours supérieures à 50%, même se ils peuvent marcher jusqu'à. Arêtes et crêtes étroites d'espace publicitaire. Ascensions de difficulté moyenne, même en terrain vertical, et degrés IVº IIIº. Très fissuré et glaciers compliqués. L'utilisation obligatoire de corde. Seulement pour les alpinistes expérimentés."</item>
+        <item>"Boucles d'oreilles longues (rocher, neige et / ou de glace) avec des pentes abruptes toujours supérieures à 50%, même se ils peuvent marcher jusqu'à. Arêtes et crêtes étroites d'espace publicitaire. Ascensions de difficulté moyenne, même en terrain vertical, et degrés IVº IIIº. Très fissuré et glaciers compliqués. L'utilisation obligatoire de corde. Seulement pour les alpinistes expérimentés."</item>
+        <item>"Escalade maintenu tant roche (Foire IVº), de la glace ou de la neige."</item>
+        <item>"Escalade maintenu tant roche (Foire IVº), de la glace ou de la neige."</item>
+        <item>"Monte et monte techniques complexes dans ne importe quel terrain, pouvant atteindre jusqu'à le degré Ve de l'escalade traditionnelle. Longueur considérable. Limitez l'obtention du diplôme en attente. Très forte exposition. Requis beaucoup de technique. Dans les régions éloignées."</item>
+        <item>"Monte et monte techniques complexes dans ne importe quel terrain, pouvant atteindre jusqu'à le degré Ve de l'escalade traditionnelle. Longueur considérable. Limitez l'obtention du diplôme en attente. Très forte exposition. Requis beaucoup de technique. Dans les régions éloignées."</item>
+        <item>"L'extrême difficulté avec un énorme exposition, de longue durée, dans des endroits éloignés."</item>
+        <item>"L'extrême difficulté avec un énorme exposition, de longue durée, dans des endroits éloignés."</item>
+        <item>"Extrêmement difficile et dangereux."</item>
+        <item>"Extrêmement difficile et dangereux."</item>
+    </string-array>
+    
+   	<string-array name="locationAccuracy">
+        <item name="1">"Très précis, la consommation élevée de la batterie"</item>
+        <item name="2">"La précision normale, la consommation normale de la batterie"</item>
+        <item name="3">"Faible précision, la consommation de batterie faible"</item>
+    </string-array>
+
+    <string-array name="offlineMapsQuality">
+        <item name="LOW">Basse qualité</item>
+        <item name="MEDIUM">Qualité moyenne</item>
+        <item name="HIGH">Haute qualité</item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory
+        android:title="@string/SettingsActivity_general_category"
+        android:key="general_category">
+
+        <ListPreference
+            android:key="locationAccuracy"
+            android:title="@string/TrackerSettingsActivity_locationAccuracy_Title"
+            android:summary="@string/TrackerSettingsActivity_locationAccuracy_Desc"
+            android:defaultValue="1"
+            android:entries="@array/locationAccuracy"
+            android:entryValues="@array/locationAccuracyValues" />
+
+        <CheckBoxPreference
+            android:key="checkCoverage"
+            android:title="@string/TrackerSettingsActivity_checkCoverage_Title"
+            android:summary="@string/TrackerSettingsActivity_checkCoverage_Desc"
+            android:defaultValue="false" />
+
+        <!--         <PreferenceScreen -->
+        <!--                 android:key="recomendedText" -->
+        <!--                 android:title="@string/TrackerSettingsActivity_recomendedText_Title" -->
+        <!--                 android:summary="@string/TrackerSettingsActivity_recomendedText_Desc"> -->
+        <!--         </PreferenceScreen> -->
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

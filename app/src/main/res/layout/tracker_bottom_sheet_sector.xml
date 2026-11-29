@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/trackerBottomSheetSector"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingBottom="20dp">
+
+    <ImageView
+        android:id="@+id/poiImageStart"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="6dip"
+        android:layout_marginEnd="6dip"
+        android:src="@drawable/refugiocuidado"
+        android:layout_gravity="top"
+        />
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="0dip"
+        android:layout_height="wrap_content"
+        android:layout_weight="8">
+
+        <TextView
+            android:id="@+id/sectorName"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Refugio de Goriz - Collado Añisclo"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:textColor="@color/primary_dark"
+            />
+
+        <RatingBar
+            android:id="@+id/sectorRatingBar"
+            android:layout_width="match_parent"
+            android:layout_height="35dp"
+            android:clickable="false"
+            android:max="5"
+            android:numStars="5"
+            android:rating="2"
+            android:scaleX="0.3"
+            android:scaleY="0.3" />
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="left"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/textSectorDistance"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Distancia: 0km"
+                    android:textSize="12sp"
+                    android:textColor="@color/primary_dark" />
+
+                <TextView
+                    android:id="@+id/textSectorMaxAltitude"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Max. Altura: 0m"
+                    android:textSize="12sp"
+                    android:textColor="@color/primary_dark" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/textSectorDesnivelPos"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"
+                    android:text="Desnivel pos: 0m"
+                    android:textSize="12sp"
+                    android:textColor="@color/primary_dark" />
+
+                <TextView
+                    android:id="@+id/textSectorDesnivelNeg"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"
+                    android:text="Desnivel neg: 0m"
+                    android:textSize="12sp"
+                    android:textColor="@color/primary_dark" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/sectorDirections"
+                style="@style/DefaultButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:drawableStart="@android:drawable/ic_menu_directions"
+                android:drawableLeft="@android:drawable/ic_menu_directions"
+                android:gravity="start|center_vertical"
+                android:text="@string/menu_directions" />
+
+            <Button
+                android:id="@+id/sectorMore"
+                style="@style/DefaultButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:drawableEnd="@android:drawable/ic_menu_info_details"
+                android:drawableRight="@android:drawable/ic_menu_info_details"
+                android:gravity="end|center_vertical"
+                android:text="@string/menu_more" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/poiImageEnd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="6dip"
+        android:layout_marginStart="6dip"
+        android:src="@drawable/refugiocuidado"
+        android:layout_gravity="top"
+        />
+
+</LinearLayout>
