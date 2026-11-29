@@ -7,14 +7,15 @@
 <p align="center">
   <img src="https://img.shields.io/badge/platform-Android-3DDC84?logo=android&logoColor=white" alt="Android">
   <img src="https://img.shields.io/badge/language-Java-ED8B00?logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/downloads-20%2C000%2B-1f6fb2" alt="20,000+ downloads">
+  <img src="https://img.shields.io/badge/downloads-500%2C000%2B-1f6fb2" alt="500,000+ downloads">
+  <img src="https://img.shields.io/badge/active%20users-5%2C000-1f6fb2" alt="5,000 active users">
   <img src="https://img.shields.io/badge/license-Apache%202.0-blue" alt="Apache 2.0">
 </p>
 
 <p align="center"><img src="docs/banner.png" alt="WorldSummits augmented reality viewer" width="640"></p>
 
-Android app of WorldSummits, a mountain social network and app that ran from 2013 to 2026 and passed
-20,000 downloads. Designed and developed by Ricardo Valles.
+Android app of WorldSummits, a mountain social network and app that ran from 2013 to 2026 and reached more than
+500,000 downloads and 5,000 active users. Designed and developed by Ricardo Valles.
 
 ## Features
 
@@ -25,10 +26,22 @@ Android app of WorldSummits, a mountain social network and app that ran from 201
 - **Location sharing** and route import.
 - Localized resources for Catalan, German, Spanish, French, Italian and Portuguese, besides the default.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screen-menu.png" alt="Main menu" width="200">
+  <img src="docs/screen-map.png" alt="Map with summits, routes and points of interest" width="200">
+  <img src="docs/screen-tracker.png" alt="Route tracker" width="200">
+</p>
+
 <p align="center">
   <img src="docs/screen-viewer.png" alt="Summit viewer" width="200">
-  &nbsp;&nbsp;
-  <img src="docs/screen-tracker.png" alt="Route tracker" width="200">
+  <img src="docs/screen-routes.png" alt="Following trails and routes" width="200">
+  <img src="docs/screen-fog.png" alt="Navigating in fog" width="200">
+</p>
+
+<p align="center">
+  <img src="docs/on-duty.png" alt="Captures taken with the app in snowy mountains" width="360">
 </p>
 
 ## Under the hood
@@ -40,8 +53,6 @@ engine, SOAP web services (ksoap2), in-app billing, AdMob, ButterKnife and Dexte
 
 <p align="center">
   <img src="docs/features-es.png" alt="WorldSummits features" width="617">
-  <br><br>
-  <img src="docs/downloads-es.png" alt="More than 20,000 downloads" width="322">
 </p>
 
 ## Project status
