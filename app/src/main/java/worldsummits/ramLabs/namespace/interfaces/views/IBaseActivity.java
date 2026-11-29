@@ -6,7 +6,7 @@ import android.os.Bundle;
 import worldsummits.ramLabs.namespace.interfaces.presenters.BasePresenter;
 
 /**
- * Created by placest on 3/4/16.
+ * by Ricardo Valles on 3/4/16.
  */
 public interface IBaseActivity {
 

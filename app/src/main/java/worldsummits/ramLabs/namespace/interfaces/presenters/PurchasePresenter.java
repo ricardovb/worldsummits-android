@@ -3,7 +3,7 @@ package worldsummits.ramLabs.namespace.interfaces.presenters;
 import android.content.Intent;
 
 /**
- * Created by placest on 3/4/16.
+ * by Ricardo Valles on 3/4/16.
  */
 public interface PurchasePresenter extends BasePresenter {
 
