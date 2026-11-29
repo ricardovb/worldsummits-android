@@ -15,7 +15,7 @@
 <p align="center"><img src="docs/banner.png" alt="WorldSummits augmented reality viewer" width="640"></p>
 
 Android app of WorldSummits, a mountain social network and app that ran from 2013 to 2026 and reached more than
-500,000 downloads and 5,000 active users. Designed and developed by Ricardo Valles.
+500,000 downloads and 5,000 active users. Designed and developed by Ricardo Valles. See also the [iOS app](https://github.com/ricardovb/worldsummits-ios).
 
 ## Features
 
